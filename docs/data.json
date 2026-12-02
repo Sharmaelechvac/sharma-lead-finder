@@ -3393,10 +3393,12 @@
    ],
    "phone": "(689) 243-9699",
    "website": "https://luih.com/",
-   "email": "",
+   "email": "info@luih.com",
    "contactName": "",
    "contactTitle": "",
-   "sources": {},
+   "sources": {
+    "email": "https://luih.com/"
+   },
    "production": false,
    "lowPriority": false,
    "status": "New",
@@ -3994,12 +3996,13 @@
    ],
    "phone": "(321)945-0242",
    "website": "http://www.casconstructions.com",
-   "email": "",
+   "email": "admin@casconstructions.com",
    "contactName": "Hernando Castano",
    "contactTitle": "President",
    "sources": {
     "contact": "https://www.myfloridalicense.com/licenseRelation.asp?SID=&licid=4342428",
-    "website": "http://www.casconstructions.com"
+    "website": "http://www.casconstructions.com",
+    "email": "http://www.casconstructions.com"
    },
    "production": false,
    "lowPriority": false,
@@ -4608,13 +4611,14 @@
    ],
    "phone": "(407)233-5098",
    "website": "https://mdconstructionfl.com/",
-   "email": "",
+   "email": "info@mdconstructionfl.com",
    "contactName": "Marcos R Davila",
    "contactTitle": "",
    "sources": {
     "contact": "https://c.lakecountyfl.gov/permit_report.ashx?type=history&number=2024070723",
     "phone": "https://c.lakecountyfl.gov/permit_report.ashx?type=history&number=2024070723",
-    "website": "https://mdconstructionfl.com/"
+    "website": "https://mdconstructionfl.com/",
+    "email": "https://mdconstructionfl.com/"
    },
    "production": false,
    "lowPriority": false,
@@ -5952,12 +5956,13 @@
    ],
    "phone": "(407)756-9400",
    "website": "http://www.vergeproperties.com",
-   "email": "",
+   "email": "cbarnes@vergeprop.com",
    "contactName": "Christopher R. Barnes",
    "contactTitle": "Certified General Contractor (CGC1522446)",
    "sources": {
     "contact": "https://vergeproperties.com/about",
-    "website": "http://www.vergeproperties.com/"
+    "website": "http://www.vergeproperties.com/",
+    "email": "http://www.vergeproperties.com"
    },
    "production": false,
    "lowPriority": false,
@@ -7194,13 +7199,14 @@
    ],
    "phone": "(407)517-9617",
    "website": "https://batiacc.com/",
-   "email": "",
+   "email": "info@batiacc.com",
    "contactName": "Mark Batia",
    "contactTitle": "Manager / Managing Member (Sunbiz)",
    "sources": {
     "contact": "http://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?inquirytype=EntityName&directionType=Initial&searchNameOrder=BATIACONSTRUCTION%20L170001004731&aggregateId=flal-l17000100473-d899cc4f-a1c3-46b1-bb78-491d742b73ea&searchTerm=BATIA%20CONSTRUCTION%20COMPANY%2C%20LLC&listNameOrder=BATIACONSTRUCTION%20L170001004731",
     "phone": "https://batiacc.com/",
-    "website": "https://batiacc.com/"
+    "website": "https://batiacc.com/",
+    "email": "https://batiacc.com/contact"
    },
    "production": false,
    "lowPriority": false,
