@@ -304,6 +304,8 @@
     .county-row { grid-template-columns: 64px 1fr; }
     .county-row .cright { grid-column: 2; }
   }
+  .office-row { grid-template-columns: 1fr; }
+  @media (max-width: 620px) { .office-row { grid-template-columns: 1fr; } }
   .dist {
     width: 64px; height: 64px; border-radius: 16px;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
@@ -360,6 +362,7 @@
   <button type="button" data-view="builders" class="active">Builders</button>
   <button type="button" data-view="permits">Latest permits</button>
   <button type="button" data-view="counties">Counties</button>
+  <button type="button" data-view="offices">Permit Offices</button>
   <button type="button" data-view="services">Service Companies</button>
 </nav>
 
@@ -618,7 +621,8 @@ function syncControls(){
     ch.classList.toggle("on", !!svcF[ch.dataset.svc]));
   const permitsOpt = $("#sort").querySelector('option[value="permits"]');
   if(permitsOpt) permitsOpt.textContent = svcView ? "Most contacts" : "Most permits";
-  $("#q").placeholder = svcView ? "Search company, contact, email, city…" : "Search builder, address, city, permit #, phone…";
+  $("#q").placeholder = VIEW === "offices" ? "Search office, city, county…" : (svcView ? "Search company, contact, email, city…" : "Search builder, address, city, permit #, phone…");
+  $("#countychips").hidden = svcView || VIEW === "offices";
   $("#sort").value = sortBy;
   $("#statusf").value = statusF;
   document.querySelectorAll("#viewnav button").forEach(b =>
@@ -814,6 +818,47 @@ function renderCounties(){
   app.innerHTML = `<p class="meta">${rows.length} area${rows.length===1?"":"s"} · Last run ${fmtEt(DATA.fetchedAt)} · ${liveCountyCount()} live · ${esc(MILES_BASIS)}</p>${body}`;
 }
 
+/* ---------------- Permit Offices ---------------- */
+let OFFICES = null;
+async function loadOffices(){
+  if(OFFICES) return OFFICES;
+  const r = await fetch("offices.json", { cache: "no-store" });
+  if(!r.ok) throw new Error("HTTP " + r.status);
+  OFFICES = await r.json();
+  return OFFICES;
+}
+function renderOffices(){
+  if(!OFFICES){
+    app.innerHTML = '<p class="meta">Loading permit offices…</p>';
+    loadOffices().then(() => { if(VIEW === "offices") render(); })
+      .catch(e => { app.innerHTML = '<div class="empty">Could not load the permit offices list.</div>'; });
+    return;
+  }
+  const needle = q.toLowerCase();
+  const rows = OFFICES.slice().sort((a,b) => a.ahj.localeCompare(b.ahj)).filter(o => {
+    if(!needle) return true;
+    return ((o.ahj||"")+" "+(o.county||"")+" "+(o.via||"")+" "+(o.type||"")).toLowerCase().includes(needle);
+  });
+  const items = rows.map(o => {
+    const delegated = o.via && o.via.toLowerCase() !== "own office";
+    const bits = [
+      esc(o.county || "") + (o.type ? " · " + esc(o.type) : ""),
+      delegated ? "Permits via " + esc(o.via) : "Own office",
+      o.phone ? `<a href="tel:+1${esc(String(o.phone).replace(/[^0-9]/g,""))}">${esc(o.phone)}</a>` : "",
+      o.portal ? `<a href="${esc(o.portal)}" target="_blank" rel="noopener">Permit portal</a>` : ""
+    ].filter(Boolean);
+    return `<article class="county-row office-row">
+      <div class="cinfo">
+        <h3>${esc(o.ahj)}</h3>
+        <div class="hint">${bits.join(" · ")}</div>
+        ${o.flags ? `<div class="hint">${esc(o.flags)}</div>` : ""}
+      </div>
+    </article>`;
+  }).join("");
+  app.innerHTML = `<p class="meta">${rows.length} permit office${rows.length===1?"":"s"} · from the Lead Tracker AHJ list, verified 2026-12-05</p>`
+    + (items ? `<div class="county-list">${items}</div>` : '<div class="empty">No permit offices match the search.</div>');
+}
+
 /* ---------------- Service Companies ---------------- */
 function b64bytes(s){ const bin = atob(s); const u = new Uint8Array(bin.length); for(let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return u; }
 async function svcFetchEnv(){
@@ -983,6 +1028,7 @@ function render(){
   KEEP_LIMITS = false;
   if(!DATA){ app.innerHTML = '<p class="meta">Loading…</p>'; return; }
   if(VIEW === "counties") renderCounties();
+  else if(VIEW === "offices") renderOffices();
   else if(VIEW === "permits") renderPermits();
   else if(VIEW === "services") renderServices();
   else renderBuilders();

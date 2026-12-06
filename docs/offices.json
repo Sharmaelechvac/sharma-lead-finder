@@ -1,0 +1,1942 @@
+[
+ {
+  "ahj": "Alachua",
+  "county": "Alachua",
+  "type": "county",
+  "via": "own office",
+  "phone": "352-374-5243",
+  "portal": "https://growth-management.alachuacounty.us/building/permits",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://growth-management.alachuacounty.us/building/permits"
+ },
+ {
+  "ahj": "Brevard",
+  "county": "Brevard",
+  "type": "county",
+  "via": "own office",
+  "phone": "(321) 633-2187",
+  "portal": "https://www.brevardfl.gov/PlanningAndDevelopment/BuildingPermits",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.brevardfl.gov/PlanningAndDevelopment/BuildingPermits/BrevardCountyBuildingPermits"
+ },
+ {
+  "ahj": "Citrus",
+  "county": "Citrus",
+  "type": "county",
+  "via": "own office",
+  "phone": "(352) 527-5310",
+  "portal": "https://www.citruscounty.gov/departments/growth_management/building/index.php",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.citruscounty.gov/departments/growth_management/building/index.php"
+ },
+ {
+  "ahj": "Hardee",
+  "county": "Hardee",
+  "type": "county",
+  "via": "own office",
+  "phone": "(863) 773-3236",
+  "portal": "https://www.hardeecountyfl.gov/departments-services/community-development/building/",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.hardeecountyfl.gov/departments-services/community-development/building/"
+ },
+ {
+  "ahj": "Hernando",
+  "county": "Hernando",
+  "type": "county",
+  "via": "own office",
+  "phone": "(352) 754-4050",
+  "portal": "https://www.hernandocounty.us/building-development/building/building-permits-applications-and-forms/",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.hernandocounty.us/building-development/building/building-permits-applications-and-forms/"
+ },
+ {
+  "ahj": "Highlands",
+  "county": "Highlands",
+  "type": "county",
+  "via": "own office",
+  "phone": "(863) 402-6643",
+  "portal": "https://www.highlandsfl.gov/departments/development_services/building/index.php",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.highlandsfl.gov/departments/development_services/building/index.php"
+ },
+ {
+  "ahj": "Hillsborough",
+  "county": "Hillsborough",
+  "type": "county",
+  "via": "own office",
+  "phone": "(813) 272-5600",
+  "portal": "https://hcfl.gov/businesses/permits-and-records",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://hcfl.gov/businesses/permits-and-records/permitting-tools/permit-office-location"
+ },
+ {
+  "ahj": "Indian River",
+  "county": "Indian River",
+  "type": "county",
+  "via": "own office",
+  "phone": "772-226-1260",
+  "portal": "https://www.indianriver.gov/services/building_and_facilities_services/building_division/index.php",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.indianriver.gov/services/building_and_facilities_services/building_division/index.php"
+ },
+ {
+  "ahj": "Lake",
+  "county": "Lake",
+  "type": "county",
+  "via": "own office",
+  "phone": "352-343-9653",
+  "portal": "https://mcdplus.lakecountyfl.gov/oprs_PT/",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.lakecountyfl.gov/182/PostStorm-Recovery-Plan-Guide"
+ },
+ {
+  "ahj": "Levy",
+  "county": "Levy",
+  "type": "county",
+  "via": "own office",
+  "phone": "(352) 486-5198",
+  "portal": "https://countyoflevyfl.portal.opengov.com/",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.levycounty.org/407/Levy-County-Online-Permitting-System"
+ },
+ {
+  "ahj": "Manatee",
+  "county": "Manatee",
+  "type": "county",
+  "via": "own office",
+  "phone": "941-748-4501 x3800",
+  "portal": "https://aca-prod.accela.com/MANATEE/",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.mymanatee.org/departments/development-services-department/building-division"
+ },
+ {
+  "ahj": "Marion",
+  "county": "Marion",
+  "type": "county",
+  "via": "own office",
+  "phone": "352-438-2400",
+  "portal": "https://www.marionfl.org/doing-business/civic-access",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.marionfl.org/agencies-departments/departments-facilities-offices/building-safety/permitting-faqs"
+ },
+ {
+  "ahj": "Okeechobee",
+  "county": "Okeechobee",
+  "type": "county",
+  "via": "own office",
+  "phone": "(863) 763-5548",
+  "portal": "https://www.okeechobeecountyfl.gov/departments/community-development/building-department",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.okeechobeecountyfl.gov/departments/community-development/building-department"
+ },
+ {
+  "ahj": "Orange",
+  "county": "Orange",
+  "type": "county",
+  "via": "own office",
+  "phone": "407-836-5550",
+  "portal": "https://fasttrack.ocfl.net/OnlineServices/",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.orangecountyfl.net/PermitsLicenses/DivisionOfBuildingSafety.aspx"
+ },
+ {
+  "ahj": "Osceola",
+  "county": "Osceola",
+  "type": "county",
+  "via": "own office",
+  "phone": "407-742-0200",
+  "portal": "https://permits.osceola.org",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.osceola.org/Doing-Business/Building-and-Permits/Apply-for-a-Building-Permit"
+ },
+ {
+  "ahj": "Pasco",
+  "county": "Pasco",
+  "type": "county",
+  "via": "own office",
+  "phone": "(727) 847-8126",
+  "portal": "https://aca-prod.accela.com/pasco/Default.asp",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.pascocountyfl.gov/government/staff_directory.php"
+ },
+ {
+  "ahj": "Pinellas",
+  "county": "Pinellas",
+  "type": "county",
+  "via": "own office",
+  "phone": "(727) 464-3888",
+  "portal": "https://pinellas.gov/applying-for-a-building-permit/",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://pinellas.gov/applying-for-a-building-permit/"
+ },
+ {
+  "ahj": "Polk",
+  "county": "Polk",
+  "type": "county",
+  "via": "own office",
+  "phone": "(863) 534-6080",
+  "portal": "https://www.polkfl.gov/services/building/permitting/",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.polkfl.gov/services/building/"
+ },
+ {
+  "ahj": "Putnam",
+  "county": "Putnam",
+  "type": "county",
+  "via": "own office",
+  "phone": "(386) 329-0307",
+  "portal": "https://www.putnam-fl.gov/departments/development-services/",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.putnam-fl.gov/departments/development-services/"
+ },
+ {
+  "ahj": "Seminole",
+  "county": "Seminole",
+  "type": "county",
+  "via": "own office",
+  "phone": "407-665-7050",
+  "portal": "https://www.seminolecountyfl.gov/departments-services/development-services/building/building-permitting",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://beta.seminolecountyfl.gov/departments-services/development-services/building/building-division-contacts"
+ },
+ {
+  "ahj": "Sumter",
+  "county": "Sumter",
+  "type": "county",
+  "via": "own office",
+  "phone": "352-689-4400",
+  "portal": "https://www.sumtercountyfl.gov/77/Building-Services",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.sumtercountyfl.gov/77/Building-Services"
+ },
+ {
+  "ahj": "Volusia",
+  "county": "Volusia",
+  "type": "county",
+  "via": "own office",
+  "phone": "(386) 736-5929",
+  "portal": "https://www.volusia.org/services/growth-and-resource-management/building-and-zoning/permit-and-zoning-center/",
+  "flags": "Merged with Lead Finder scan target; confirm phone and delegated-via from Lead Tracker overlay",
+  "source": "https://www.volusia.org/services/growth-and-resource-management/building-and-zoning/permit-and-zoning-center/"
+ },
+ {
+  "ahj": "Alachua",
+  "county": "Alachua",
+  "type": "city",
+  "via": "own office",
+  "phone": "(386) 418-6120",
+  "portal": "https://bsaonline.com/Login?uid=2536",
+  "flags": "E-Permitting Portal (BS&A Online) linked from city Building page; city Building Division processes/issues permits",
+  "source": "https://www.cityofalachua.com/264/Building"
+ },
+ {
+  "ahj": "Archer",
+  "county": "Alachua",
+  "type": "city",
+  "via": "Alachua County",
+  "phone": "352-374-5243",
+  "portal": "https://growth-management.alachuacounty.us/building/permits",
+  "flags": "City Administration handles licensing and permitting intake per cityofarcher.com/administration; building permits go through Alachua County Building Division - delegation unverified on current official city page",
+  "source": "https://growth-management.alachuacounty.us/building/permits"
+ },
+ {
+  "ahj": "Gainesville",
+  "county": "Alachua",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-334-5050",
+  "portal": "https://www4.citizenserve.com/Portal/PortalController?Action=showHomePage&ctzPagePrefix=Portal_&installationID=308&original_iid=0&original_contactID=0",
+  "flags": "PermitGNV portal linked from official Building Division page",
+  "source": "https://www.gainesvillefl.gov/Government-Pages/Government/Departments/Sustainable-Development/Building-Division/Building-Common-Questions"
+ },
+ {
+  "ahj": "Hawthorne",
+  "county": "Alachua",
+  "type": "city",
+  "via": "Alachua County",
+  "phone": "352-374-5243",
+  "portal": "https://growth-management.alachuacounty.us/building/permits",
+  "flags": "permits via Alachua County per interlocal agreement for building permit/inspection services; City Hall phone 352-481-2432 (cityofhawthorne.net)",
+  "source": "https://growth-management.alachuacounty.us/building/permits"
+ },
+ {
+  "ahj": "High Springs",
+  "county": "Alachua",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-454-7322",
+  "portal": "https://www.highsprings.gov/building",
+  "flags": "CitizenServe online permitting portal linked from official building page; phone confirmed on official city Building Department directory PDF",
+  "source": "https://www.highsprings.gov/building"
+ },
+ {
+  "ahj": "LaCrosse",
+  "county": "Alachua",
+  "type": "city",
+  "via": "Alachua County",
+  "phone": "352-374-5243",
+  "portal": "https://growth-management.alachuacounty.us/building/permits",
+  "flags": "County provides building plan review and inspection services for LaCrosse per Alachua County interlocal/LMS documents; permits via county CitizenServe linked from county permits page",
+  "source": "https://growth-management.alachuacounty.us/building/permits"
+ },
+ {
+  "ahj": "Micanopy",
+  "county": "Alachua",
+  "type": "city",
+  "via": "Alachua County",
+  "phone": "352-466-3121",
+  "portal": "https://growth-management.alachuacounty.us/building/permits",
+  "flags": "Delegated: town clerk zoning compliance only; building permit issued by Alachua County per interlocal agreement; county building phone 352-374-5243",
+  "source": "https://micanopytown.com/building-department/"
+ },
+ {
+  "ahj": "Newberry",
+  "county": "Alachua",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-472-3927",
+  "portal": "https://ci-newberry-fl.smartgovcommunity.com",
+  "flags": "SmartGov portal",
+  "source": "https://www.newberryfl.gov/1224/Building"
+ },
+ {
+  "ahj": "Waldo",
+  "county": "Alachua",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-468-1001",
+  "portal": "https://waldo-fl.com/land-development-codes/",
+  "flags": "No online portal - contact Waldo City Hall for forms",
+  "source": "https://waldo-fl.com/land-development-codes/"
+ },
+ {
+  "ahj": "Cape Canaveral",
+  "county": "Brevard",
+  "type": "city",
+  "via": "own office",
+  "phone": "321-868-1220",
+  "portal": "https://bsaonline.com/Home/MunicipalityHome?uid=2695",
+  "flags": "BS&A Online portal linked from official city permitting page; PIN required for first-time users",
+  "source": "https://www.capecanaveral.gov/community_/city_departments/building_permits.php"
+ },
+ {
+  "ahj": "Cocoa",
+  "county": "Brevard",
+  "type": "city",
+  "via": "own office",
+  "phone": "321-433-8501",
+  "portal": "https://www.citizenserve.com/Portal/PortalController?Action=showLogin&ctzPagePrefix=Portal_&installationID=331&original_iid=0&original_contactID=0",
+  "flags": "CitizenServe online permitting portal linked from official Building & Permitting page",
+  "source": "https://www.cocoafl.gov/139/Building-Permitting"
+ },
+ {
+  "ahj": "Cocoa Beach",
+  "county": "Brevard",
+  "type": "city",
+  "via": "own office",
+  "phone": "321-868-3217",
+  "portal": "https://www.cityofcocoabeach.com/136/Building-Division",
+  "flags": "Building Division phone on official site; permits accepted through OpenGov linked from source",
+  "source": "https://www.cityofcocoabeach.com/136/Building-Division"
+ },
+ {
+  "ahj": "Grant-Valkaria",
+  "county": "Brevard",
+  "type": "city",
+  "via": "own office",
+  "phone": "321-951-1380",
+  "portal": "https://www.grantvalkaria.org/building",
+  "flags": "Not delegated to Brevard County: town states its Building Department has permitting jurisdiction for all properties in town; BS&A apply link on official page; exact BS&A URL not extracted",
+  "source": "https://www.grantvalkaria.org/building"
+ },
+ {
+  "ahj": "Indialantic",
+  "county": "Brevard",
+  "type": "city",
+  "via": "own office",
+  "phone": "321-722-6110",
+  "portal": "https://www.indialantic.com/1227/Building-Permit-Information-and-Payments",
+  "flags": "Building Official phone; building page also lists 321-723-2242; online application limited to HVAC/windows/doors/shutters/re-roof",
+  "source": "https://www.indialantic.com/1222/Departments"
+ },
+ {
+  "ahj": "Indian Harbour Beach",
+  "county": "Brevard",
+  "type": "city",
+  "via": "own office",
+  "phone": "321-773-3181",
+  "portal": "http://www.indianharbourbeach.org/1182/Building-Department",
+  "flags": "Online permit portal linked from official Building Department page; phone shown as 321.773.3181 on official page",
+  "source": "http://www.indianharbourbeach.org/1182/Building-Department"
+ },
+ {
+  "ahj": "Malabar",
+  "county": "Brevard",
+  "type": "city",
+  "via": "own office",
+  "phone": "321-727-7764",
+  "portal": "https://malabarfl.portal.iworq.net/",
+  "flags": "iWorq portal linked from official FAQ as To Apply or Pay for a building permit",
+  "source": "https://www.townofmalabar.org/381/Malabar-FAQs"
+ },
+ {
+  "ahj": "Melbourne",
+  "county": "Brevard",
+  "type": "city",
+  "via": "own office",
+  "phone": "321-608-7900",
+  "portal": "https://www.melbourneflorida.org/Government/Departments/Code-Compliance-Division/Building-Section",
+  "flags": "EnerGov portal referenced on source page; direct portal URL not extracted in text fetch",
+  "source": "https://www.melbourneflorida.org/Government/Departments/Code-Compliance-Division/Building-Section"
+ },
+ {
+  "ahj": "Melbourne Beach",
+  "county": "Brevard",
+  "type": "city",
+  "via": "own office",
+  "phone": "321-724-5860",
+  "portal": "https://www.melbournebeachfl.org/Forms-and-Documents",
+  "flags": "unverified online portal - no online building portal confirmed on official site; forms page used",
+  "source": "https://www.melbournebeachfl.org/Forms-and-Documents"
+ },
+ {
+  "ahj": "Melbourne Village",
+  "county": "Brevard",
+  "type": "city",
+  "via": "own office",
+  "phone": "321-723-8300",
+  "portal": "https://melbournevillage.org/204/Permits",
+  "flags": "Runs own permits - NOT delegated to Brevard County; applications by email/mail/drop-off; no online portal",
+  "source": "https://melbournevillage.org/204/Permits"
+ },
+ {
+  "ahj": "Palm Bay",
+  "county": "Brevard",
+  "type": "city",
+  "via": "own office",
+  "phone": "321-953-8924",
+  "portal": "https://ims.palmbayfl.gov/ims",
+  "flags": "iMS portal; website https://ims.palmbayfl.gov/ims printed on official Building Dept documents",
+  "source": "https://www.palmbayfl.gov/government/city-departments-a-to-e/building-permits-inspections"
+ },
+ {
+  "ahj": "Palm Shores",
+  "county": "Brevard",
+  "type": "city",
+  "via": "own office",
+  "phone": "321-242-4555",
+  "portal": null,
+  "flags": "permit_website unverified - town site townofpalmshores.org could not be fetched in this check; phone is Town Hall number confirmed on Brevard County Supervisor of Elections official site; town's own site lists a Building Department/Building Official in secondary summaries of townofpalmshores.org; NOT Palm Beach Shores - palmbeachshoresfl.us is a different town in Palm Beach County",
+  "source": "https://www.votebrevard.gov/Voter-Information/Contact-Your-Elected-Officials/Municipal-Officials"
+ },
+ {
+  "ahj": "Rockledge",
+  "county": "Brevard",
+  "type": "city",
+  "via": "own office",
+  "phone": "321-221-7540",
+  "portal": "https://cityofrockledge.org/142/Building-Division",
+  "flags": "All permits submitted through the SmartGOV portal per official Building Division page; inspection request line 321-204-6354",
+  "source": "https://cityofrockledge.org/142/Building-Division"
+ },
+ {
+  "ahj": "Satellite Beach",
+  "county": "Brevard",
+  "type": "city",
+  "via": "own office",
+  "phone": "321-773-4409",
+  "portal": "https://www.satellitebeach.gov/departments/community-development/permit-information/",
+  "flags": "Community Development Dept phone (321) 773-4409 on official page; online permitting via BS&A portal linked from page",
+  "source": "https://www.satellitebeach.gov/departments/community-development/permit-information/"
+ },
+ {
+  "ahj": "Titusville",
+  "county": "Brevard",
+  "type": "city",
+  "via": "own office",
+  "phone": "321-567-3760",
+  "portal": "https://www.titusville.com/187/Building-Department",
+  "flags": "Building Department phone 321-567-3760 in department directory block on official page (page footer city phone 321-567-3775 also shown); online permitting portal linked from page",
+  "source": "https://www.titusville.com/187/Building-Department"
+ },
+ {
+  "ahj": "West Melbourne",
+  "county": "Brevard",
+  "type": "city",
+  "via": "own office",
+  "phone": "321-837-7776",
+  "portal": "https://www.westmelbourne.org/59/Building-Department/",
+  "flags": "City permitting portal live for all permit submittals since 2024-03-05 per city page",
+  "source": "https://www.westmelbourne.org/59/Building-Department/"
+ },
+ {
+  "ahj": "Crystal River",
+  "county": "Citrus",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-795-4216",
+  "portal": "https://bsaonline.com/Home/MunicipalityHome?uid=2285",
+  "flags": "BS&A Online portal linked from official Building Department page",
+  "source": "http://www.crystalriverfl.org/1379/Building-Department"
+ },
+ {
+  "ahj": "Inverness",
+  "county": "Citrus",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-726-3401",
+  "portal": "https://www.Inverness.gov/586/Building-Permit-Services",
+  "flags": "Community Development Dept phone 352-726-3401 on official permitting page; online portal applications accepted per official page (portal link on that page)",
+  "source": "https://www.Inverness.gov/586/Building-Permit-Services"
+ },
+ {
+  "ahj": "Bowling Green",
+  "county": "Hardee",
+  "type": "city",
+  "via": "Hardee County",
+  "phone": "863-773-3236",
+  "portal": "https://www.hardeecountyfl.gov/departments-services/community-development/building/",
+  "flags": "Permits via Hardee County Building Dept (iWorQ); city zoning sign-off required first; City Hall 863-375-2255 confirmed on bowlinggreenfl.org",
+  "source": "https://www.hardeecountyfl.gov/departments-services/community-development/building/"
+ },
+ {
+  "ahj": "Wauchula",
+  "county": "Hardee",
+  "type": "city",
+  "via": "Hardee County",
+  "phone": "863-773-3236",
+  "portal": "https://www.hardeecountyfl.gov/departments-services/community-development/building/",
+  "flags": "Building permits issued by Hardee County Building Department; City of Wauchula Planning and Zoning (863-773-9193) does building permit sign-offs first per cityofwauchula.gov/227/Planning-and-Zoning",
+  "source": "https://www.hardeecountyfl.gov/departments-services/community-development/building/"
+ },
+ {
+  "ahj": "Zolfo Springs",
+  "county": "Hardee",
+  "type": "city",
+  "via": "Hardee County",
+  "phone": "(863) 773-3236",
+  "portal": "https://www.hardeecountyfl.gov/departments-services/community-development/building/",
+  "flags": "Town sign-off form required first; then Hardee County Building Dept issues permit",
+  "source": "http://www.townofzolfo.com/faqs/356"
+ },
+ {
+  "ahj": "Brooksville",
+  "county": "Hernando",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-540-3853",
+  "portal": "https://www.civicgov4.com/fl_brooksville/portal",
+  "flags": "City Building Division handles all permits in city limits; portal linked as Permits Portal on source page",
+  "source": "https://www.cityofbrooksville.us/199/Building-Division"
+ },
+ {
+  "ahj": "Weeki Wachee",
+  "county": "Hernando",
+  "type": "city",
+  "via": "Hernando County",
+  "phone": "(352) 754-4050",
+  "portal": "https://hernandocountyfl-energovweb.tylerhost.net/apps/selfservice#/home",
+  "flags": "City abolished 2020-06-09 by Chapter 2020-196 Laws of Florida; now unincorporated Hernando County",
+  "source": "https://www.hernandocounty.us/building-development/building/"
+ },
+ {
+  "ahj": "Avon Park",
+  "county": "Highlands",
+  "type": "city",
+  "via": "Highlands County",
+  "phone": "(863) 452-4403",
+  "portal": "https://www.avonpark.city/buildingpermits",
+  "flags": "City page directs applicants to Highlands County permit forms, procedures and fees and to the Highlands County eTRAKiT portal linked from that page; Highlands County Building Department (863) 402-6646; city Building Official contact (863) 452-4403",
+  "source": "https://www.avonpark.city/buildingpermits"
+ },
+ {
+  "ahj": "Lake Placid",
+  "county": "Highlands",
+  "type": "city",
+  "via": "Highlands County",
+  "phone": "863-402-6643",
+  "portal": "https://www.highlandsfl.gov/etrakit/index.php",
+  "flags": "Town page on lakeplacidfl.net states building permits require town zoning approval and are ultimately issued by Highlands County Building Dept; county phone 863-402-6643 on highlandsfl.gov; town phone 863-699-3747; county eTRAKiT portal linked from highlandsfl.gov",
+  "source": "https://www.lakeplacidfl.net/265/Permit-Applications"
+ },
+ {
+  "ahj": "Sebring",
+  "county": "Highlands",
+  "type": "city",
+  "via": "own office",
+  "phone": "863-471-5102",
+  "portal": "https://mysebring.com/DocumentCenter/View/103/Building-Construction-Application",
+  "flags": "Phone (863) 471-5102 printed on official City of Sebring building permit applications on mysebring.com; no online permit portal found on official site - applications submitted by email to building@mysebring.com",
+  "source": "https://mysebring.com/DocumentCenter/View/103/Building-Construction-Application"
+ },
+ {
+  "ahj": "Plant City",
+  "county": "Hillsborough",
+  "type": "city",
+  "via": "own office",
+  "phone": "813-659-4254",
+  "portal": "https://plantcitygov.com/services/business_center/development_services.php",
+  "flags": "All Development Services accessed via MaintStar portal (h8.maintstar.co/plantcityportal per official city documents); Building phone 813-659-4254 from official City of Plant City contact list on plantcitygov.com; bldgemail@plantcitygov.com",
+  "source": "https://plantcitygov.com/services/business_center/development_services.php"
+ },
+ {
+  "ahj": "Tampa",
+  "county": "Hillsborough",
+  "type": "city",
+  "via": "own office",
+  "phone": "813-274-3100",
+  "portal": "https://www.tampa.gov/construction-services",
+  "flags": "Construction Services Division phone (813) 274-3100 option 1 on official page; online permitting via Accela Citizen Access linked from page",
+  "source": "https://www.tampa.gov/construction-services"
+ },
+ {
+  "ahj": "Temple Terrace",
+  "county": "Hillsborough",
+  "type": "city",
+  "via": "own office",
+  "phone": "813-506-6460",
+  "portal": "https://www.templeterrace.gov/273/Permitting-Services",
+  "flags": "Permitting Office direct phone 813-506-6460 per official Building Permit Fees Schedule page; Permitting Services page lists city Tel 813.506.6400",
+  "source": "https://www.templeterrace.gov/584/Building-Permit-Fees-Schedule"
+ },
+ {
+  "ahj": "Fellsmere",
+  "county": "Indian River",
+  "type": "city",
+  "via": "own office",
+  "phone": "772-646-6319",
+  "portal": "https://www.cityoffellsmere.org/comm-dev/page/building-division",
+  "flags": "No online portal confirmed; forms submitted to permits@cityoffellsmere.org; phone from official City of Fellsmere building forms",
+  "source": "https://www.cityoffellsmere.org/comm-dev/page/building-division"
+ },
+ {
+  "ahj": "Indian River Shores",
+  "county": "Indian River",
+  "type": "city",
+  "via": "own office",
+  "phone": "772-231-4453",
+  "portal": "https://www.mgoconnect.org",
+  "flags": "MGO Connect contractor portal linked from official Building Department page",
+  "source": "https://www.indianrivershores.gov/administration_departments/building/index.php"
+ },
+ {
+  "ahj": "Orchid",
+  "county": "Indian River",
+  "type": "city",
+  "via": "own office",
+  "phone": "772-581-2770",
+  "portal": "https://www.mgoconnect.org",
+  "flags": "Town partnered with MyGovernmentOnline (MGO); select Town of Orchid jurisdiction in portal; phone is Town Hall/Building Dept main",
+  "source": "https://www.townoforchid.com/residents/building-permits-inspections/application-portal/"
+ },
+ {
+  "ahj": "Sebastian",
+  "county": "Indian River",
+  "type": "city",
+  "via": "own office",
+  "phone": "772-589-5537",
+  "portal": "https://www.cityofsebastian.org/189/Online-Permits",
+  "flags": "Building Department phone 772-589-5537 on official Online Permits page; permits via MGOConnect (MGO) portal",
+  "source": "https://www.cityofsebastian.org/189/Online-Permits"
+ },
+ {
+  "ahj": "Vero Beach",
+  "county": "Indian River",
+  "type": "city",
+  "via": "Indian River County",
+  "phone": "772-226-1260",
+  "portal": "https://www.indianriver.gov/services/building_and_facilities_services/building_division/index.php",
+  "flags": "City shares Building Department with Indian River County per city site; county uses MyGovernmentOnline (MGO); city Planning approval required before permit issuance",
+  "source": "https://www.covb.org/342/Building-Related-Resources"
+ },
+ {
+  "ahj": "Astatula",
+  "county": "Lake",
+  "type": "city",
+  "via": "own office",
+  "phone": "(352) 742-1100 ext. 3",
+  "portal": "https://townofastatula.com/docs/building-department/",
+  "flags": "No online permit portal found on official town site - permits via town Building Department (paper/email); town Contact page also lists Building Services Clerk at 352-966-9720 ext. 3",
+  "source": "https://townofastatula.com/docs/building-department/"
+ },
+ {
+  "ahj": "Clermont",
+  "county": "Lake",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-241-7315",
+  "portal": "https://etrakit.clermontfl.org/",
+  "flags": "Building Services; eTRAKiT online permitting via city website Online Permitting link",
+  "source": "https://www.clermontfl.gov/182/Frequently-Asked-Questions"
+ },
+ {
+  "ahj": "Eustis",
+  "county": "Lake",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-483-5462",
+  "portal": "https://app.govwell.com/eustis",
+  "flags": "GovWell portal linked as Permit Portal from official Building Department page; building phone from official Eustis permit applications",
+  "source": "https://www.eustis.org/Government/Departments/Development-Services/Building"
+ },
+ {
+  "ahj": "Fruitland Park",
+  "county": "Lake",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-360-6727",
+  "portal": "https://www.fruitlandpark.org/business-building-and-development/building-and-renovating/",
+  "flags": "BS&A Online Portal linked from official page; exact BS&A URL not extracted; phone from official Community Development and Building forms",
+  "source": "https://www.fruitlandpark.org/business-building-and-development/building-and-renovating/"
+ },
+ {
+  "ahj": "Groveland",
+  "county": "Lake",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-429-2141",
+  "portal": "https://gvld-trk.aspgov.com/etrakit/",
+  "flags": "eTRAKiT portal URL published on official Building Division page",
+  "source": "https://groveland-fl.gov/130/Building-Division"
+ },
+ {
+  "ahj": "Howey-in-the-Hills",
+  "county": "Lake",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-324-2290",
+  "portal": "https://howey.portal.iworq.net",
+  "flags": "Building Services contracted to Alpha/Willdan Engineering; official page lists call 352-324-2290 x102 for permit/inspection questions",
+  "source": "https://www.howey.org/236/Building-Services"
+ },
+ {
+  "ahj": "Lady Lake",
+  "county": "Lake",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-751-1511",
+  "portal": "https://www.ladylakefl.gov/213/Building-Permits",
+  "flags": "Building Services phone 352-751-1511 on ladylakefl.gov Growth Management/Building Services pages; CitizenServe Growth Management portal linked from source page",
+  "source": "https://www.ladylakefl.gov/213/Building-Permits"
+ },
+ {
+  "ahj": "Leesburg",
+  "county": "Lake",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-728-9735",
+  "portal": "https://cdpservices.leesburgflorida.gov/prod/oprs_pt/",
+  "flags": "Building Division phone 352-728-9735 on leesburgflorida.gov building documents; OPRS portal linked from city Building / Permit Portal pages",
+  "source": "https://www.leesburgflorida.gov/my_city/departments/building/index.php"
+ },
+ {
+  "ahj": "Mascotte",
+  "county": "Lake",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-557-8888",
+  "portal": "https://mascottefl.portal.iworq.net",
+  "flags": "Building services provided by Willdan Engineering for the city",
+  "source": "https://www.cityofmascotte.com/169/Building-Dept---Permits-Inspections"
+ },
+ {
+  "ahj": "Minneola",
+  "county": "Lake",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-394-3598",
+  "portal": "https://www.minneola.us/print/2001",
+  "flags": "Phone shown as 352-394-3598 ext 180; Public Permit Portal (CommunityCore) linked from source page; services provided by SAFEbuilt",
+  "source": "https://www.minneola.us/print/2001"
+ },
+ {
+  "ahj": "Montverde",
+  "county": "Lake",
+  "type": "city",
+  "via": "own office",
+  "phone": "407-469-2681",
+  "portal": "https://mymontverde.com/",
+  "flags": "Permit Portal linked on town homepage; direct portal URL unverified",
+  "source": "https://mymontverde.com/locations/montverde-town-hall-2/"
+ },
+ {
+  "ahj": "Mount Dora",
+  "county": "Lake",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-735-7115",
+  "portal": "https://www.mountdora.gov/1246/Online-Permitting",
+  "flags": "Permit Online Portal linked from source page",
+  "source": "https://www.mountdora.gov/1246/Online-Permitting"
+ },
+ {
+  "ahj": "Tavares",
+  "county": "Lake",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-742-6213",
+  "portal": "https://www.tavaresfl.gov/478/Community-Development",
+  "flags": "Community Development Dept phone (352) 742-6213 on official page; Permitting Technician line is same number; permit applications submitted by email to permits@tavares.org per page",
+  "source": "https://www.tavaresfl.gov/478/Community-Development"
+ },
+ {
+  "ahj": "Umatilla",
+  "county": "Lake",
+  "type": "city",
+  "via": "own office",
+  "phone": "(352) 669-3125",
+  "portal": "https://www.umatillafl.org/203/SUBMIT-A-PERMIT-APPLICATION",
+  "flags": "Development and Public Services Building Permit Portal; account required",
+  "source": "https://www.umatillafl.org/207/Permitting"
+ },
+ {
+  "ahj": "Bronson",
+  "county": "Levy",
+  "type": "city",
+  "via": "Levy County",
+  "phone": "(352) 486-5198",
+  "portal": "https://countyoflevyfl.portal.opengov.com/",
+  "flags": "Town Zoning Compliance Verification required first; then Levy County Development Department issues permit via OpenGov",
+  "source": "https://www.levycounty.org/407/Levy-County-Online-Permitting-System"
+ },
+ {
+  "ahj": "Cedar Key",
+  "county": "Levy",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-543-5132",
+  "portal": "https://www.cityofcedarkey.org/284/Building-Permit-Process",
+  "flags": "Building services contracted to JPI Inc.; no online portal on current page - submit at City Hall or by email",
+  "source": "https://www.cityofcedarkey.org/284/Building-Permit-Process"
+ },
+ {
+  "ahj": "Chiefland",
+  "county": "Levy",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-493-6711",
+  "portal": "https://cityofchiefland.com/building-zoning/",
+  "flags": "Building & permitting contracted to Florida Municipal Services Inc. and M.T. Causley Inc.; no online portal found on official site",
+  "source": "https://cityofchiefland.com/building-zoning/"
+ },
+ {
+  "ahj": "Fanning Springs",
+  "county": "Levy",
+  "type": "city",
+  "via": "own office",
+  "phone": "(352) 463-2855",
+  "portal": "https://fanningspring-permit.portal.iworq.net",
+  "flags": "City spans Levy and Gilchrist counties; city Building Department issues permits and does inspections within city boundaries in both counties",
+  "source": "https://www.fanningsprings.org/building-department/"
+ },
+ {
+  "ahj": "Inglis",
+  "county": "Levy",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-447-4107",
+  "portal": "https://inglisflpermitplanning.portal.iworq.net",
+  "flags": "Town Zoning & Permitting Office ext. 105; Building Official via DBC Services on site every other Wednesday",
+  "source": "https://www.townofinglis.org/code-enforcement-zoning-and-land-use/"
+ },
+ {
+  "ahj": "Otter Creek",
+  "county": "Levy",
+  "type": "city",
+  "via": "Levy County",
+  "phone": null,
+  "portal": null,
+  "flags": "unverified: phone unverified; permit_website unverified for town - no official Town of Otter Creek building/permit page found; Levy County Development Dept 352-486-5198 and OpenGov portal https://countyoflevyfl.portal.opengov.com/ are the county official route but delegation for Otter Creek not confirmed on an official town/county page",
+  "source": "https://www.levycounty.org/407/Levy-County-Online-Permitting-System"
+ },
+ {
+  "ahj": "Williston",
+  "county": "Levy",
+  "type": "city",
+  "via": "own office",
+  "phone": "(352) 528-3060",
+  "portal": "https://www.willistonfl.org/community-development-department/page/permitting",
+  "flags": "Permitting facilitated through SafeBuilt per city page; applications by email to permits@willistonfl.org",
+  "source": "https://www.willistonfl.org/community-development-department/page/permitting"
+ },
+ {
+  "ahj": "Yankeetown",
+  "county": "Levy",
+  "type": "city",
+  "via": "own office",
+  "phone": "(352)447-2511",
+  "portal": "https://www.yankeetownfl.org/index.asp?SEC=074169B1-68B0-4DE7-8DFF-6EADDECBFB9F",
+  "flags": "Building Department staffed by SAFEbuilt per town Permits page; phone and inspection line (352)628-7904 from town permit packet on yankeetownfl.org",
+  "source": "https://www.yankeetownfl.org/index.asp?SEC=074169B1-68B0-4DE7-8DFF-6EADDECBFB9F"
+ },
+ {
+  "ahj": "Anna Maria",
+  "county": "Manatee",
+  "type": "city",
+  "via": "own office",
+  "phone": "(941) 708-6130 ext. 140",
+  "portal": "https://www6.citizenserve.com/Portal/PortalController?Action=showHomePage&ctzPagePrefix=Portal_&installationID=171",
+  "flags": "Citizen Portal (CitizenServe) linked from city Building Department page for inspections/permits",
+  "source": "https://www.cityofannamaria.com/189/Building-Department"
+ },
+ {
+  "ahj": "Bradenton",
+  "county": "Manatee",
+  "type": "city",
+  "via": "own office",
+  "phone": "941-932-9414",
+  "portal": "https://aca-prod.accela.com/bradenton/default.aspx",
+  "flags": "Accela Citizen Access portal confirmed on city permitting page",
+  "source": "https://cityofbradenton.com/permitting"
+ },
+ {
+  "ahj": "Bradenton Beach",
+  "county": "Manatee",
+  "type": "city",
+  "via": "own office",
+  "phone": "941-778-1005",
+  "portal": "https://www.citizenserve.com/bradentonbeach",
+  "flags": "Phone is 941-778-1005 ext. 210 for Building & Planning; CitizenServe portal URL from official city documents",
+  "source": "https://www.CityofBradentonBeach.com/158/Building-Planning"
+ },
+ {
+  "ahj": "Holmes Beach",
+  "county": "Manatee",
+  "type": "city",
+  "via": "own office",
+  "phone": "941-708-5833",
+  "portal": "https://www.holmesbeachfl.org/departments/building_department/index.php",
+  "flags": "CitizenServe portal linked from city Building Department page",
+  "source": "https://www.holmesbeachfl.org/departments/building_department/index.php"
+ },
+ {
+  "ahj": "Longboat Key",
+  "county": "Manatee",
+  "type": "city",
+  "via": "own office",
+  "phone": "941-316-1966",
+  "portal": "https://www.longboatkey.org/228/Accela-Online-Permitting-Inspections",
+  "flags": "Town spans Manatee and Sarasota counties; town permits whole town; Accela system since 2025-04-22",
+  "source": "https://www.longboatkey.org/202/Building-Division"
+ },
+ {
+  "ahj": "Palmetto",
+  "county": "Manatee",
+  "type": "city",
+  "via": "own office",
+  "phone": "(941) 721-2166",
+  "portal": null,
+  "flags": "permit_website unverified - official city sitemap confirms a Building Department page with a BS&A Online Portal sub-page but the direct portal URL was not confirmed; phone (941) 721-2166 and 601 17th Street West address confirmed on official Building Department documents at palmettofl.org; submittal via portal preferred - no emailed submittals",
+  "source": "https://www.palmettofl.org/sitemap"
+ },
+ {
+  "ahj": "Belleview",
+  "county": "Marion",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-245-7021",
+  "portal": "https://www.belleviewfl.org/149/Building",
+  "flags": "Building Division phone ext. 2105; no online portal - forms/applications on city site",
+  "source": "https://www.belleviewfl.org/149/Building"
+ },
+ {
+  "ahj": "Dunnellon",
+  "county": "Marion",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-465-8500",
+  "portal": "https://www.dunnellon.org/departments/community-development/building-permits",
+  "flags": "Community Development phone on official site; online via BS&A linked from source",
+  "source": "https://www.dunnellon.org/departments/community-development/building-permits"
+ },
+ {
+  "ahj": "McIntosh",
+  "county": "Marion",
+  "type": "city",
+  "via": "Marion County",
+  "phone": "352-438-2400",
+  "portal": "https://www.marionfl.org/doing-business/online-forms/building-permits",
+  "flags": "Town site permit approval / letter of approval required before a Marion County permit may be pulled",
+  "source": "https://townofmcintosh.org/wp-content/uploads/2025/08/Site-Plan-Permit.pdf"
+ },
+ {
+  "ahj": "Ocala",
+  "county": "Marion",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-629-8421",
+  "portal": "http://crwtrakit.ocalafl.org/eTRAKiT3/",
+  "flags": "eTrakit portal plus ePlans/ProjectDox for plan review",
+  "source": "https://www.ocalafl.gov/government/city-departments-a-h/growth-management/electronic-plan-review"
+ },
+ {
+  "ahj": "Reddick",
+  "county": "Marion",
+  "type": "city",
+  "via": "Marion County",
+  "phone": "352-438-2400",
+  "portal": "https://www.marionfl.org/doing-business/civic-access",
+  "flags": "Delegation: no own municipal building department found - permits via Marion County Building Safety through its Civic Access portal; phone is Marion County Building Safety main line on official county site; Reddick Town Hall is a separate office",
+  "source": "https://www.marionfl.org/agencies-departments/departments-facilities-offices/building-safety/permitting-faqs"
+ },
+ {
+  "ahj": "Okeechobee",
+  "county": "Okeechobee",
+  "type": "city",
+  "via": "own office",
+  "phone": "863-763-9821",
+  "portal": "https://www.cityofokeechobee.com/building-permitting.html",
+  "flags": "No online permit applications available per official FAQ - in person/fax/mail only; permitting contact Theresa Forde / Building Official Jeff Newell at this number",
+  "source": "https://www.cityofokeechobee.com/building-permitting.html"
+ },
+ {
+  "ahj": "Apopka",
+  "county": "Orange",
+  "type": "city",
+  "via": "own office",
+  "phone": "(407) 703-1713",
+  "portal": "https://www.apopka.gov/253/Permitting",
+  "flags": "City Building-Safety page states online permitting portal is OpenGov; official Permitting page used as permit website (direct OpenGov URL not extracted from official page)",
+  "source": "https://apopka.gov/222/Building-Safety"
+ },
+ {
+  "ahj": "Bay Lake",
+  "county": "Orange",
+  "type": "city",
+  "via": "Central Florida Tourism Oversight District",
+  "phone": "(407) 828-2034",
+  "portal": "https://permitting.oversightdistrict.org/",
+  "flags": "City lies within Central Florida Tourism Oversight District; District Building & Safety Department is the permitting AHJ (not Orange County); portal is Accela Citizen Access via permitting.oversightdistrict.org",
+  "source": "https://www.oversightdistrict.org/district-permitting/building-and-safety/"
+ },
+ {
+  "ahj": "Belle Isle",
+  "county": "Orange",
+  "type": "city",
+  "via": "own office",
+  "phone": "(407) 581-8161",
+  "portal": "https://www.teamues.com/city-of-belle-isle-permits-portal/",
+  "flags": "Permitting contracted by the city to Universal Engineering Sciences (UES) - city page states all applications must be submitted to Universal Engineering for review/approval and inspections; building permits phone is UES number; City Hall (407) 851-7730",
+  "source": "https://www.belleislefl.gov/building/page/building-permits-universal-engineering"
+ },
+ {
+  "ahj": "Eatonville",
+  "county": "Orange",
+  "type": "city",
+  "via": "own office",
+  "phone": "407-623-8909",
+  "portal": "https://www.townofeatonville.org/1207/Planning-Permitting",
+  "flags": "No separate online portal confirmed on official site; permit info via Planning Zoning and Building Department page",
+  "source": "https://www.townofeatonville.org/1207/Planning-Permitting"
+ },
+ {
+  "ahj": "Edgewood",
+  "county": "Orange",
+  "type": "city",
+  "via": "Orange County",
+  "phone": "407-851-2920",
+  "portal": "https://fasttrack.ocfl.net/OnlineServices/",
+  "flags": "Interlocal agreement: Orange County processes most building permits and inspections via Fast Track after Edgewood zoning review; city phone from official Edgewood documents",
+  "source": "https://edgewood-fl.gov/permitting/page/single-family-residence-sfr-permits"
+ },
+ {
+  "ahj": "Lake Buena Vista",
+  "county": "Orange",
+  "type": "city",
+  "via": "Central Florida Tourism Oversight District",
+  "phone": "407-828-2034",
+  "portal": "https://ca.rcid.org/citizenaccess",
+  "flags": "Permitting runs through CFTOD Building & Safety Dept not Orange County; phone and Accela Citizen Access URL in district permit application requirements on oversightdistrict.org",
+  "source": "https://www.oversightdistrict.org/wp-content/uploads/2026/01/Policy_PermitAppRqmts2026.pdf"
+ },
+ {
+  "ahj": "Maitland",
+  "county": "Orange",
+  "type": "city",
+  "via": "own office",
+  "phone": "407-539-6150",
+  "portal": "https://www.itsmymaitland.com/174/Permitting-Process-Overview",
+  "flags": "EnerGov online permitting linked from source page; phone is Permit Specialists line on official How to Apply page",
+  "source": "https://www.itsmymaitland.com/174/Permitting-Process-Overview"
+ },
+ {
+  "ahj": "Oakland",
+  "county": "Orange",
+  "type": "city",
+  "via": "own office",
+  "phone": "689-229-9974",
+  "portal": "https://oaklandfl.gov/1014/Building-Permit-Department",
+  "flags": "Permitting contracted to Willdan Engineering (offsite); applications by email to oaklandfl@willdan.com - no online portal found on official site",
+  "source": "https://oaklandfl.gov/1014/Building-Permit-Department"
+ },
+ {
+  "ahj": "Ocoee",
+  "county": "Orange",
+  "type": "city",
+  "via": "own office",
+  "phone": "407-905-3104",
+  "portal": "https://permits.ocoee.org",
+  "flags": "Online permitting at permits.ocoee.org per Building Division header",
+  "source": "https://www.ocoee.org/DocumentCenter/View/22242/Private-Provider-Process-PDF"
+ },
+ {
+  "ahj": "Orlando",
+  "county": "Orange",
+  "type": "city",
+  "via": "own office",
+  "phone": "407-246-2271",
+  "portal": "https://www.orlando.gov/Building-Development/Permits-Inspections/Get-a-Permit",
+  "flags": "Permitting Services Division; also listed as Orlando.gov/permits on official permit application (P 407.246.2271)",
+  "source": "https://www.orlando.gov/Building-Development/Permits-Inspections/Get-a-Permit"
+ },
+ {
+  "ahj": "Windermere",
+  "county": "Orange",
+  "type": "city",
+  "via": "own office",
+  "phone": "407-277-9795",
+  "portal": "https://pdcsllc.com/cities/windermere/",
+  "flags": "Building department services contracted to PDCS - PDCS page states partnership with Town of Windermere and lists 407-277-9795; portal is provider site not a .gov domain; Town Hall 407-876-2563 per town.windermere.fl.us",
+  "source": "https://pdcsllc.com/cities/windermere/"
+ },
+ {
+  "ahj": "Winter Garden",
+  "county": "Orange",
+  "type": "city",
+  "via": "own office",
+  "phone": "407-877-5136",
+  "portal": "https://bsaonline.com/CD_PermitAjaxApplication/ApplyForPermit?applicationGuid=ed7290b4-c94d-49bc-bc50-d217a81c732e&propertyGuid=0&projectGuid=0&uid=3123",
+  "flags": "BS&A online portal URL as published on city Building page; contractors online-only since 2026-01-01",
+  "source": "https://www.cwgdn.com/291/Building"
+ },
+ {
+  "ahj": "Winter Park",
+  "county": "Orange",
+  "type": "city",
+  "via": "own office",
+  "phone": "407-599-3237",
+  "portal": "https://cityofwinterpark.org/departments/building-permitting-services/",
+  "flags": "Permitting Self-Service Portal linked from city Building and Permitting Services page",
+  "source": "https://cityofwinterpark.org/departments/building-permitting-services/"
+ },
+ {
+  "ahj": "Kissimmee",
+  "county": "Osceola",
+  "type": "city",
+  "via": "own office",
+  "phone": "407-518-2140",
+  "portal": "https://cityofkissimmeefl-energovweb.tylerhost.net/apps/selfservice#/home",
+  "flags": "Development Services dept phone on kissimmee.gov; dept oversees building permits/plan review/inspections; EnerGov Citizen Self-Service portal linked via city Permits & Inspections service",
+  "source": "https://www.kissimmee.gov/My-Government/City-Departments-Offices/Development-Services"
+ },
+ {
+  "ahj": "St. Cloud",
+  "county": "Osceola",
+  "type": "city",
+  "via": "own office",
+  "phone": "407-957-7224",
+  "portal": "https://www.stcloudfl.gov/1652/Online-Permit-Application-Submittals",
+  "flags": "Building Department phone 407-957-7224 per official stcloudfl.gov Staff Directory and Building Dept permit forms (city hall main 407-957-7300); online permit application portal page",
+  "source": "https://www.stcloudfl.gov/1652/Online-Permit-Application-Submittals"
+ },
+ {
+  "ahj": "Dade City",
+  "county": "Pasco",
+  "type": "city",
+  "via": "own office",
+  "phone": "352-521-1460",
+  "portal": "https://www.dadecityfl.gov/our_government/departments/building_department/index.php",
+  "flags": "Building permit line on official site; city main 352-523-5050; online via iWorQ Citizen Portal linked from source",
+  "source": "https://www.dadecityfl.gov/our_government/departments/building_department/index.php"
+ },
+ {
+  "ahj": "New Port Richey",
+  "county": "Pasco",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-853-1047",
+  "portal": "https://nprcitizenaccess.org",
+  "flags": "EnerGov Citizen Access Portal linked from source page; City Hall footer phone 727-853-1016",
+  "source": "https://www.cityofnewportrichey.org/Business/Development/Building-Division"
+ },
+ {
+  "ahj": "Port Richey",
+  "county": "Pasco",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-816-1900",
+  "portal": "https://portrichey.portal.iworq.net/portalhome/portrichey",
+  "flags": "Official city permitting FAQ says check with Development Services at 727-816-1900 #2 and apply online via the iWorQ portal or in person at 6333 Ridge Rd; a direct Development Services number 727-835-1099 also appears on city letterhead",
+  "source": "https://www.cityofportrichey.gov/DocumentCenter/View/1326/011325-FAQ-Updatedpdf-101986-KB"
+ },
+ {
+  "ahj": "San Antonio",
+  "county": "Pasco",
+  "type": "city",
+  "via": "City of Dade City",
+  "phone": "352-588-2127",
+  "portal": "http://www.sanantonioflorida.org/219/Building-Permits",
+  "flags": "Delegation to another city not the county: official San Antonio page states the city is in a local agreement with the City of Dade City for building permit services - Dade City Building Department 38020 Meridian Ave phone 352-523-5050 issues the permits; all applications must be approved by San Antonio PRIOR to submitting to Dade City; phone shown is San Antonio Permit Coordinator / City Hall",
+  "source": "http://www.sanantonioflorida.org/219/Building-Permits"
+ },
+ {
+  "ahj": "St. Leo",
+  "county": "Pasco",
+  "type": "city",
+  "via": "City of Dade City",
+  "phone": "352-523-5050",
+  "portal": "https://www.dadecityfl.gov/our_government/departments/building_department/index.php",
+  "flags": "Delegation: City of Dade City issues St. Leo (Town of Saint Leo) building permits under a local/interlocal agreement per official Dade City Building Dept page - not Pasco County; St. Leo approval required first; Dade City Building Dept phone (352) 523-5050",
+  "source": "https://www.dadecityfl.gov/our_government/departments/building_department/index.php"
+ },
+ {
+  "ahj": "Zephyrhills",
+  "county": "Pasco",
+  "type": "city",
+  "via": "own office",
+  "phone": "813-780-0020",
+  "portal": "http://www.ci.zephyrhills.fl.us/162/Building-Department",
+  "flags": "City Building/Code Enforcement Department issues residential and commercial permits per city page",
+  "source": "http://www.ci.zephyrhills.fl.us/162/Building-Department"
+ },
+ {
+  "ahj": "Belleair",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "(727) 588-1477",
+  "portal": "https://www.townofbelleair.com/401/Building",
+  "flags": "Town runs its own Building Department; online registration/permitting portal linked from town Building page",
+  "source": "https://www.townofbelleair.com/401/Building"
+ },
+ {
+  "ahj": "Belleair Beach",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "Pinellas County",
+  "phone": "(727) 595-4646",
+  "portal": "https://aca-prod.accela.com/pinellas",
+  "flags": "County page: Pinellas County Building and Development Review Services issues permits for Belleair Beach - contact Pinellas County Building Services for permitting/inspection; city pre-permit at City Hall (727) 595-4646 first; portal is Pinellas County Access Portal (Accela)",
+  "source": "https://pinellas.gov/building-departments-in-pinellas-county/"
+ },
+ {
+  "ahj": "Belleair Bluffs",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "(727) 202-6825",
+  "portal": "https://safebuilt.com/locations/florida-gulf-coast-office",
+  "flags": "Permitting/inspections transitioned from Pinellas County to SAFEbuilt (city's contractor) on August 15-16, 2025 - all new permits issued through SAFEbuilt; phone is SAFEbuilt; City Hall (727) 584-2151",
+  "source": "https://www.belleairbluffs.org/home-page/page/building-permits"
+ },
+ {
+  "ahj": "Belleair Shore",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "Pinellas County",
+  "phone": "(727) 593-9296",
+  "portal": "https://aca-prod.accela.com/pinellas",
+  "flags": "County page: Pinellas County Building and Development Review Services issues permits for Belleair Shore - contact Pinellas County Building Services for permitting/inspection; town pre-permit application (signed by SAFEbuilt representative, per town form on belleairshore.com) required first; phone is Town Hall",
+  "source": "https://pinellas.gov/building-departments-in-pinellas-county/"
+ },
+ {
+  "ahj": "Clearwater",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-562-4567",
+  "portal": "https://aca-prod.accela.com/clearwater/default.aspx",
+  "flags": "Construction Services / Planning & Development; Accela Citizen Access portal referenced on official city pages",
+  "source": "https://www.myclearwater.com/Business-Development/Permitting"
+ },
+ {
+  "ahj": "Dunedin",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-298-3210",
+  "portal": "https://cityofdunedinfl-energovweb.tylerhost.net/apps/selfservice#/home",
+  "flags": "Building Division phone on official site; Tyler EnerGov CSS portal linked from official site",
+  "source": "https://www.dunedingov.com/City-Services/Business-Development/Building-Codes-Permits-Construction/Permits-Inspections"
+ },
+ {
+  "ahj": "Gulfport",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-893-1024",
+  "portal": "https://mygulfport.us/community-development/",
+  "flags": "BS&A portal referenced on official Community Development page; exact BS&A URL not extracted; permitting line confirmed",
+  "source": "https://mygulfport.us/community-development/"
+ },
+ {
+  "ahj": "Indian Rocks Beach",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "Pinellas County",
+  "phone": "727-464-3888",
+  "portal": "https://aca-prod.accela.com/pinellas",
+  "flags": "Pinellas County Building Services assumed Building Department role Mar 2020 per official city page; city pre-approval required for some permits; city phone 727-595-2517",
+  "source": "https://www.indian-rocks-beach.com/departments/planning-zoning-and-permitting-department/"
+ },
+ {
+  "ahj": "Indian Shores",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-474-7786",
+  "portal": "https://www.myindianshores.com/2229/Building-Department",
+  "flags": "Town has its own Building Department (not Redington Shores/Pinellas County); phone/building dept confirmed in official town agenda packet; online portal is CommunityCore linked from town site",
+  "source": "https://www.myindianshores.com/AgendaCenter/ViewFile/Agenda/_08192026-1193"
+ },
+ {
+  "ahj": "Kenneth City",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "Pinellas County",
+  "phone": "727-464-3888",
+  "portal": "https://pinellas.gov/applying-for-a-building-permit/",
+  "flags": "Pinellas County BDRS serves Kenneth City per pinellas.gov; permits via county Accela Access Portal linked on source page; town handles zoning and some city-only permits per kennethcityfl.org interlocal list",
+  "source": "https://pinellas.gov/applying-for-a-building-permit/"
+ },
+ {
+  "ahj": "Largo",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-586-7488",
+  "portal": "https://cityoflargofl-energovweb.tylerhost.net/apps/selfservice#/home",
+  "flags": "Building Permits phone 727-586-7488 on City of Largo building services page; LCAP EnerGov portal URL in official largo.com LCAP guide",
+  "source": "https://cdn.cms7.revize.com/revize/largoflorida/building_services/index.php"
+ },
+ {
+  "ahj": "Madeira Beach",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-391-9951",
+  "portal": "https://www.mgoconnect.org/cp/portal",
+  "flags": "Building & Community Development listed x287 on official directory; MGO portal cited in city building documents",
+  "source": "https://madeirabeachfl.gov/directory"
+ },
+ {
+  "ahj": "North Redington Beach",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-202-6825",
+  "portal": "https://safebuilt.com/locations/florida-gulf-coast-office",
+  "flags": "Permitting contracted to SafeBuilt (not Pinellas County); town hall 727-391-4848",
+  "source": "https://townofnorthredingtonbeach.com/residents/service-providers/"
+ },
+ {
+  "ahj": "Oldsmar",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "Pinellas County",
+  "phone": "727-464-3888",
+  "portal": "https://pinellas.gov/applying-for-a-building-permit/",
+  "flags": "Delegation: all Florida Building Code permits issued by Pinellas County per interlocal agreement effective 2021-09-01; city Building Division 813-749-1100 handles zoning/flood/fire pre-permit approval first",
+  "source": "https://www.myoldsmar.com/173/Building-Division"
+ },
+ {
+  "ahj": "Pinellas Park",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-369-5647",
+  "portal": "https://www.pinellaspark.gov/1980/Permits-and-Building-Services",
+  "flags": "General Permit Information line on official city page; building permit online portal linked from official page",
+  "source": "https://www.pinellaspark.gov/1980/Permits-and-Building-Services"
+ },
+ {
+  "ahj": "Redington Beach",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "(727) 202-6825",
+  "portal": "https://townofredingtonbeach.com/news-and-notices/safebuilt-update",
+  "flags": "Building services now administered by SAFEbuilt as the town's contractor - phone (727) 202-6825 from the SAFEbuilt permit application for the Town of Redington Beach; official town page confirms SAFEbuilt launched the town's public permit portal (via app.communitycore.com); previously from June 2024 permits were issued by the Town of Redington Shores Building Department at 727-262-2218 - service has changed; town hall phone (727) 391-3875",
+  "source": "https://townofredingtonbeach.com/news-and-notices/safebuilt-update"
+ },
+ {
+  "ahj": "Redington Shores",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-397-5538",
+  "portal": "https://townofredingtonshores.com/building-department/",
+  "flags": "Building Department is option 1 on 727-397-5538 per official town page; online portal linked from official page (SmartGov); town also provided building department services for Redington Beach under a Feb 2024 interlocal agreement",
+  "source": "https://townofredingtonshores.com/building-department/"
+ },
+ {
+  "ahj": "Safety Harbor",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "Pinellas County",
+  "phone": "(727) 724-1515",
+  "portal": "https://www.CityOfSafetyHarbor.com/95/Permits",
+  "flags": "Partial delegation: official city page states building/inspection activities are under an Interlocal Agreement with Pinellas County effective May 1 2021 - Pinellas County Building Services (727) 464-3888 issues many permit types including electric plumbing roof and mechanical and performs Florida Building Code review; city retains Land Development Code review and some city-only permits; phone shown is the City of Safety Harbor permitting line",
+  "source": "https://www.CityOfSafetyHarbor.com/95/Permits"
+ },
+ {
+  "ahj": "Seminole",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-391-0204",
+  "portal": "http://www.myseminole.com/192/Permits",
+  "flags": "Building Division phone 727-391-0204 on official Permits page; Permit and Licensing Technicians also listed at 727-392-1966 Ext. 126; online portal is CitizenServe linked from page",
+  "source": "http://www.myseminole.com/192/Permits"
+ },
+ {
+  "ahj": "South Pasadena",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-343-4192",
+  "portal": "http://cms2.revize.com/revize/southpasadena/businesses/permits/index.php",
+  "flags": "Community Improvement Dept phone (727) 343-4192 on official Permits page and on official files.mysouthpasadena.com permit checklist; city site hosted on Revize CMS under mysouthpasadena.com; online portal launched per page",
+  "source": "http://cms2.revize.com/revize/southpasadena/businesses/permits/index.php"
+ },
+ {
+  "ahj": "St. Pete Beach",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-367-2735",
+  "portal": "https://www.stpetebeach.org/163",
+  "flags": "Building and Permitting general phone 727-367-2735 and permits@stpetebeach.org on official Community Development page",
+  "source": "https://www.stpetebeach.org/163"
+ },
+ {
+  "ahj": "St. Petersburg",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-893-7231",
+  "portal": "https://www.stpete.org/constructionservices",
+  "flags": "Construction Services and Permitting phone (727) 893-7231 per official stpete.org Directory/Service Center; building permits page at stpete.org/business/building_permitting",
+  "source": "https://www.stpete.org/connect_with_us/directories/directory.php"
+ },
+ {
+  "ahj": "Tarpon Springs",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-942-5617",
+  "portal": "http://www.ctsfl.us/159/Building-Development",
+  "flags": "Building Development phone 727-942-5617 on official page; electronic submission via GoPost portal required per page",
+  "source": "http://www.ctsfl.us/159/Building-Development"
+ },
+ {
+  "ahj": "Treasure Island",
+  "county": "Pinellas",
+  "type": "city",
+  "via": "own office",
+  "phone": "727-547-4575",
+  "portal": "http://opps-ti.org/",
+  "flags": "Permits ext 230; inspections ext 431; OPPS-TI portal linked from city page",
+  "source": "https://www.mytreasureisland.org/permit_application_and_forms/index.php"
+ },
+ {
+  "ahj": "Auburndale",
+  "county": "Polk",
+  "type": "city",
+  "via": "own office",
+  "phone": "(863) 965-5530",
+  "portal": "https://auburndalefl.govbuilt.com/",
+  "flags": "Construction Services registers contractors, issues building permits, reviews plans and inspects; Building/Permitting/Licensing platform is GovBuilt, linked from city page",
+  "source": "https://auburndalefl.com/construction-services/"
+ },
+ {
+  "ahj": "Bartow",
+  "county": "Polk",
+  "type": "city",
+  "via": "own office",
+  "phone": "(863) 534-0157",
+  "portal": "https://www.cityofbartow.net/159/Building-Department",
+  "flags": "Building Department direct line 863-534-0157 (inspections/permitting, per city Permitting & Inspections page); city main number on page footer is (863) 534-0100; online building permit application linked from city Building page",
+  "source": "https://www.cityofbartow.net/159/Building-Department"
+ },
+ {
+  "ahj": "Davenport",
+  "county": "Polk",
+  "type": "city",
+  "via": "own office",
+  "phone": "863-419-3300",
+  "portal": "https://portal.iworq.net/DAVENPORT/permits/600",
+  "flags": "Building & Planning phone 863-419-3300 ext 128 on official site; iWorQ portal linked from official building pages",
+  "source": "https://www.mydavenport.org/buildingplanning"
+ },
+ {
+  "ahj": "Dundee",
+  "county": "Polk",
+  "type": "city",
+  "via": "own office",
+  "phone": "863-438-8330",
+  "portal": "https://townofdundee.com/departments/building-services/",
+  "flags": "Development Services phone on official town site; permits by application to town - no online portal found",
+  "source": "https://townofdundee.com/departments/building-services/"
+ },
+ {
+  "ahj": "Eagle Lake",
+  "county": "Polk",
+  "type": "city",
+  "via": "own office",
+  "phone": "863-229-5032",
+  "portal": "https://www.eaglelakefl.gov/building",
+  "flags": "Accela online permitting portal linked from official building page; exact Accela agency URL not extracted",
+  "source": "https://www.eaglelakefl.gov/building"
+ },
+ {
+  "ahj": "Fort Meade",
+  "county": "Polk",
+  "type": "city",
+  "via": "own office",
+  "phone": "863-285-1100",
+  "portal": null,
+  "flags": "unverified: building-specific phone and portal not confirmed from official site; phone is City Hall number from official city document; city runs own Building and Permitting Department per official city notice",
+  "source": "https://www.cityoffortmeade.org/"
+ },
+ {
+  "ahj": "Frostproof",
+  "county": "Polk",
+  "type": "city",
+  "via": "own office",
+  "phone": "863-635-7851",
+  "portal": "https://cityoffrostproof.com/departments/building/",
+  "flags": "No online permit portal on official page; applications by email/fax/in person; Building Official direct 863-635-7854 also listed",
+  "source": "https://cityoffrostproof.com/departments/building/"
+ },
+ {
+  "ahj": "Haines City",
+  "county": "Polk",
+  "type": "city",
+  "via": "own office",
+  "phone": "863-421-3600",
+  "portal": "https://hainescity.com/156/Building-Division",
+  "flags": "",
+  "source": "https://hainescity.com/156/Building-Division"
+ },
+ {
+  "ahj": "Highland Park",
+  "county": "Polk",
+  "type": "city",
+  "via": "Polk County",
+  "phone": "863-534-6080",
+  "portal": "https://aca-prod.accela.com/POLKCO/",
+  "flags": "Village authorizes then Polk County Building Division issues permit per interlocal agreement (village form lists county phone 863-534-6080); Village Clerk phone 863-455-6518",
+  "source": "https://highlandpark-fl.org/Permit_Authorization_Form_VHP.pdf"
+ },
+ {
+  "ahj": "Hillcrest Heights",
+  "county": "Polk",
+  "type": "city",
+  "via": "Polk County",
+  "phone": "863-534-6080",
+  "portal": "https://aca-prod.accela.com/POLKCO/",
+  "flags": "unverified town office - no official town website found; Polk County permit system/Accela portal holds Hillcrest Heights permits",
+  "source": "https://www.polkfl.gov/services/building/"
+ },
+ {
+  "ahj": "Lake Alfred",
+  "county": "Polk",
+  "type": "city",
+  "via": "own office",
+  "phone": "863-291-5748",
+  "portal": "https://aca-prod.accela.com/COLA",
+  "flags": "Community Development phone and Accela Citizen Access Portal confirmed on mylakealfred.com",
+  "source": "https://www.mylakealfred.com/166/Building-Permits"
+ },
+ {
+  "ahj": "Lake Hamilton",
+  "county": "Polk",
+  "type": "city",
+  "via": "own office",
+  "phone": "863-439-1910",
+  "portal": "https://www.townoflakehamilton.com/1210/Building-Permit-Application",
+  "flags": "Town phone on townoflakehamilton.com; town Community Development reviews permits with town Building Official; online application linked from source building permit application page",
+  "source": "https://www.townoflakehamilton.com/1205/Community-Development-Department"
+ },
+ {
+  "ahj": "Lake Wales",
+  "county": "Polk",
+  "type": "city",
+  "via": "own office",
+  "phone": "863-676-5115",
+  "portal": "https://secure.lakewalesfl.gov/permits",
+  "flags": "Permitting phone 863-676-5115 on city permit forms at lakewalesfl.gov; contractor portal URL published on official Contractor Online Portal page",
+  "source": "https://www.lakewalesfl.gov/909/Contractor-Online-Portal"
+ },
+ {
+  "ahj": "Lakeland",
+  "county": "Polk",
+  "type": "city",
+  "via": "own office",
+  "phone": "863-834-6012",
+  "portal": "https://ims.lakelandgov.net",
+  "flags": "Building Inspection phone 863-834-6012 and iMS portal linked on lakelandgov.net",
+  "source": "https://www.lakelandgov.net/departments/community-economic-development/building-inspection/ims/"
+ },
+ {
+  "ahj": "Mulberry",
+  "county": "Polk",
+  "type": "city",
+  "via": "own office",
+  "phone": "863-425-1125",
+  "portal": "https://aca-prod.accela.com/MULBERRY/Default.aspx",
+  "flags": "Accela portal linked from official forms page; phone from official city documents on cityofmulberryfl.org",
+  "source": "https://www.cityofmulberryfl.org/building-department/page/forms-needed-apply-permit"
+ },
+ {
+  "ahj": "Polk City",
+  "county": "Polk",
+  "type": "city",
+  "via": "own office",
+  "phone": "863-984-1375",
+  "portal": "https://www.mypolkcity.org/building",
+  "flags": "City issues its own permits but processes them on Polk County's Accela system - system use only not a county delegation; Building contact is Development Services Director at 863-984-1375 x231 per official staff directory",
+  "source": "https://www.mypolkcity.org/building"
+ },
+ {
+  "ahj": "Winter Haven",
+  "county": "Polk",
+  "type": "city",
+  "via": "own office",
+  "phone": "863-291-5695",
+  "portal": "https://mywinterhaven.com/342/Building-Permits-Licenses",
+  "flags": "New applications via Accela Citizen Access portal linked from city page; eSuite/ProjectDox for 2025 and older permits",
+  "source": "https://mywinterhaven.com/342/Building-Permits-Licenses"
+ },
+ {
+  "ahj": "Crescent City",
+  "county": "Putnam",
+  "type": "city",
+  "via": "Putnam County",
+  "phone": "386-329-0307",
+  "portal": "https://www.putnam-fl.gov/departments/development-services/building-department/",
+  "flags": "City site: contracts with Putnam County for Building Department Services; city planning 386-698-2525",
+  "source": "https://crescentcity-fl.com/planning-zoning/"
+ },
+ {
+  "ahj": "Interlachen",
+  "county": "Putnam",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-684-3811",
+  "portal": "https://www.interlachen-fl.gov/buildingandzoning",
+  "flags": "No online portal - all building permitting issued at Town Hall per official page; phone confirmed on official town documents",
+  "source": "https://www.interlachen-fl.gov/buildingandzoning"
+ },
+ {
+  "ahj": "Palatka",
+  "county": "Putnam",
+  "type": "city",
+  "via": "Putnam County",
+  "phone": "386-329-0100",
+  "portal": "https://www.putnam-fl.gov/departments/development-services/building-department/",
+  "flags": "Consolidated/delegated: city official page says Planning Dept partners with Putnam County to process all building permits and applications must be filed with County first (county Building 386-329-0307); some work still requires City permits; county site currently lists Palatka as no inter-local agreement - conflict flagged",
+  "source": "https://www.palatka-fl.gov/131/Planning-Department"
+ },
+ {
+  "ahj": "Pomona Park",
+  "county": "Putnam",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-649-4902",
+  "portal": null,
+  "flags": "permit_website unverified - no building/permits page or online portal found on official town site pomonapark.com; Putnam County Building Department official page states the county has NO interlocal agreement for Pomona Park and directs building applicants to the town office; phone is Town Hall (386) 649-4902 also listed for Pomona Park on the county page",
+  "source": "https://www.putnam-fl.gov/departments/development-services/building-department/"
+ },
+ {
+  "ahj": "Welaka",
+  "county": "Putnam",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-467-9800",
+  "portal": "https://www.welaka-fl.gov/building-department/pages/building-permits",
+  "flags": "Town Hall phone; Building Department ext 105 per town contact list; building services via Universal Engineering Sciences with citizen portal linked from town homepage; inspections Wednesdays only per town page",
+  "source": "https://www.welaka-fl.gov/building-department/pages/building-permits"
+ },
+ {
+  "ahj": "Altamonte Springs",
+  "county": "Seminole",
+  "type": "city",
+  "via": "own office",
+  "phone": "(407) 571-8433",
+  "portal": "https://altamontefl-energovpub.tylerhost.net/Apps/SelfService",
+  "flags": "Permitting phone listed as Permitting on city Quick Contacts page; Building and Fire Safety Department permits in-house; EnerGov SelfService portal",
+  "source": "https://www.altamonte.org/406/Building-Fire-Safety"
+ },
+ {
+  "ahj": "Casselberry",
+  "county": "Seminole",
+  "type": "city",
+  "via": "own office",
+  "phone": "407-262-7700",
+  "portal": "https://www5.citizenserve.com/Portal/PortalController?Action=showPermit&ctzPagePrefix=Portal_&installationID=221&original_iid=0&original_contactID=0&original_iid=0&original_contactID=0",
+  "flags": "CitizenServe online permitting system linked from official Building Division page",
+  "source": "https://www.casselberry.org/668/Building-Division"
+ },
+ {
+  "ahj": "Lake Mary",
+  "county": "Seminole",
+  "type": "city",
+  "via": "own office",
+  "phone": "407-585-1361",
+  "portal": "https://gopost-lakemary.eplansoftreview.com/#/login?portal=lakemary",
+  "flags": "Building Division permit phone 407-585-1361/1371 on city permit application and portal URL on lakemaryfl.com Building page",
+  "source": "https://www.lakemaryfl.com/157/Building"
+ },
+ {
+  "ahj": "Longwood",
+  "county": "Seminole",
+  "type": "city",
+  "via": "own office",
+  "phone": "407-260-3462",
+  "portal": "https://www.longwoodfl.org/169/Permitting-and-Inspections",
+  "flags": "SmartGov portal linked from source page",
+  "source": "https://www.longwoodfl.org/169/Permitting-and-Inspections"
+ },
+ {
+  "ahj": "Oviedo",
+  "county": "Seminole",
+  "type": "city",
+  "via": "own office",
+  "phone": "407-971-5755",
+  "portal": "https://ovdo-egov.aspgov.com/Click2GovBP/index.html",
+  "flags": "Click2Gov Building Permit portal linked from official Online Building Permit Applications page",
+  "source": "https://www.cityofoviedo.net/1072"
+ },
+ {
+  "ahj": "Sanford",
+  "county": "Seminole",
+  "type": "city",
+  "via": "own office",
+  "phone": "407-688-5051",
+  "portal": "https://sanfordfl.gov/government/development-services/building-division/",
+  "flags": "Building Division phone shown as 407.688.5051 on official page; all permitting via CitizenServe portal linked from page",
+  "source": "https://sanfordfl.gov/government/development-services/building-division/"
+ },
+ {
+  "ahj": "Winter Springs",
+  "county": "Seminole",
+  "type": "city",
+  "via": "own office",
+  "phone": "407-327-5963",
+  "portal": "https://www.winterspringsfl.org/263/Building-Permits",
+  "flags": "Civic Access Portal linked from city Building and Permits page",
+  "source": "https://www.winterspringsfl.org/263/Building-Permits"
+ },
+ {
+  "ahj": "Bushnell",
+  "county": "Sumter",
+  "type": "city",
+  "via": "Sumter County",
+  "phone": "352-689-4400",
+  "portal": "https://www.citizenserve.com/sumtercounty/",
+  "flags": "Delegated 2025-04-01: Sumter County Building Services is primary contact for permits/inspections in city; City Hall 352-793-2591",
+  "source": "https://cityofbushnellfl.com/news_detail_T10_R189.php"
+ },
+ {
+  "ahj": "Center Hill",
+  "county": "Sumter",
+  "type": "city",
+  "via": "Sumter County",
+  "phone": "352-689-4400",
+  "portal": "https://www.citizenserve.com/sumtercounty/",
+  "flags": "Permits via Sumter County consolidated Building Services (county provides building services to all five Sumter cities per official Bushnell announcement); city hall phone unverified",
+  "source": "https://www.sumtercountyfl.gov/77/Building-Services"
+ },
+ {
+  "ahj": "Coleman",
+  "county": "Sumter",
+  "type": "city",
+  "via": "Sumter County",
+  "phone": "352-689-4400",
+  "portal": "https://www.sumtercountyfl.gov/77/Building-Services",
+  "flags": "City site links Online Building Permits to Sumter County Building Department; city hall 352-748-1017; county provides building services to all five Sumter cities",
+  "source": "https://www.cityofcolemanfl.com/citybusiness.html"
+ },
+ {
+  "ahj": "Webster",
+  "county": "Sumter",
+  "type": "city",
+  "via": "Sumter County",
+  "phone": "352-689-4400",
+  "portal": "https://www.sumtercountyfl.gov/77/Building-Services",
+  "flags": "City does not process building permits; Sumter County Building Services is permit office and its CitizenServe portal lists City of Webster; city hall 352-793-2073",
+  "source": "https://www.sumtercountyfl.gov/77/Building-Services"
+ },
+ {
+  "ahj": "Wildwood",
+  "county": "Sumter",
+  "type": "city",
+  "via": "Sumter County",
+  "phone": "352-689-4400",
+  "portal": "https://www.sumtercountyfl.gov/77/Building-Services",
+  "flags": "City outsources Building Department to Sumter County - all permits issued by Sumter County per city zoning brochure; City Development Services 352-330-1334 handles zoning/site plan first",
+  "source": "https://legacywildwood.teammunicode.com/sites/default/files/fileattachments/development_services/page/6166/zoning_brochure_260421.pdf"
+ },
+ {
+  "ahj": "Daytona Beach",
+  "county": "Volusia",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-671-8178",
+  "portal": "https://daytonabeach.ims16.com/ims",
+  "flags": "Permits & Licensing phone on official site; applications online at iMS portal cited on official site",
+  "source": "https://www.daytonabeach.gov/258/Permits-Licensing"
+ },
+ {
+  "ahj": "Daytona Beach Shores",
+  "county": "Volusia",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-763-5377",
+  "portal": "https://www.civicgov4.com/fl_daytonabeachshores/portal/",
+  "flags": "Building Division phone on official site; CivicGov portal linked from official site",
+  "source": "https://www.dbshores.org/397/Building-Permits"
+ },
+ {
+  "ahj": "DeBary",
+  "county": "Volusia",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-601-0212",
+  "portal": "https://debary.org/158/Building",
+  "flags": "City contracts PDCS LLC for building code administration (not county); CitizenServe portal linked from source",
+  "source": "https://debary.org/158/Building"
+ },
+ {
+  "ahj": "DeLand",
+  "county": "Volusia",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-626-7007",
+  "portal": "https://deland.org/197/Citizen-Portal",
+  "flags": "Building Department phone on official site; Citizen Portal / Accela linked from official site",
+  "source": "https://www.deland.org/179/Building---Business-Tax-Receipts-Permitt"
+ },
+ {
+  "ahj": "Deltona",
+  "county": "Volusia",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-878-8660",
+  "portal": "https://www.deltonafl.gov/186/Permitting-Forms",
+  "flags": "Permitting phone on official city forms; online via City of Deltona Self Service portal linked from official site - direct portal URL unverified",
+  "source": "https://www.deltonafl.gov/186/Permitting-Forms"
+ },
+ {
+  "ahj": "Edgewater",
+  "county": "Volusia",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-424-2400",
+  "portal": "https://www.cityofedgewater.org/265/Development-Services",
+  "flags": "City has Online Permitting section per official sitemap; direct portal URL unverified",
+  "source": "https://www.cityofedgewater.org/265/Development-Services"
+ },
+ {
+  "ahj": "Holly Hill",
+  "county": "Volusia",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-248-9442",
+  "portal": "https://buildhollyhill.cc/",
+  "flags": "Civic Access portal (buildhollyhill.cc) for inspections/permit search; applications also by email to permitdesk@hollyhillfl.org per official city pages",
+  "source": "https://www.hollyhillfl.org/cd/page/building-permit-applications"
+ },
+ {
+  "ahj": "Lake Helen",
+  "county": "Volusia",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-228-2531",
+  "portal": "https://www.lakehelen.org/government/permits-building-forms-business-tax-city-codes-maps",
+  "flags": "Building/Permit phone on lakehelen.org; city Building Dept issues permits - no online portal, submission in person/mail/email to permits@lakehelen.org; uses Volusia County forms and fee schedule",
+  "source": "https://www.lakehelen.org/government/permits-building-forms-business-tax-city-codes-maps"
+ },
+ {
+  "ahj": "New Smyrna Beach",
+  "county": "Volusia",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-410-2800",
+  "portal": "https://permits.cityofnsb.com",
+  "flags": "Building Dept direct line 386-410-2800 per official Building Dept packet; city hall main 386-410-2600; EnerGov Citizen Self-Service",
+  "source": "https://www.cityofnsb.com/675/Plans-Application-Process"
+ },
+ {
+  "ahj": "Oak Hill",
+  "county": "Volusia",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-345-3522",
+  "portal": "https://www.oakhillfl.gov/",
+  "flags": "Building permits and inspections handled by Universal Engineering Sciences (UES) via portal linked on city homepage; city phone shown as 3863453522",
+  "source": "https://www.oakhillfl.gov/"
+ },
+ {
+  "ahj": "Orange City",
+  "county": "Volusia",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-775-5423",
+  "portal": "https://www.orangecityfl.gov/departments/development-services/building-division/",
+  "flags": "Building Department services provided by PDCS LLC per official page",
+  "source": "https://www.orangecityfl.gov/departments/development-services/building-division/"
+ },
+ {
+  "ahj": "Ormond Beach",
+  "county": "Volusia",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-610-0540",
+  "portal": "https://www.ormondbeach.org/328/Building-Permits",
+  "flags": "Portal is Tyler EnerGov Civic Access linked from official Building Division page; direct portal URL not printed in official page text",
+  "source": "https://www.ormondbeach.org/328/Building-Permits"
+ },
+ {
+  "ahj": "Pierson",
+  "county": "Volusia",
+  "type": "city",
+  "via": "own office",
+  "phone": "(386) 749-2661",
+  "portal": "https://townofpierson.org/building-permits-and-inspections",
+  "flags": "Building services provided for the town by Universal Engineering Sciences (UES) - inspections (386) 756-1105; applications accepted by email at info@townofpierson.org; phone shown is Pierson Town Center / Building Division number on official town permit documents",
+  "source": "https://townofpierson.org/building-permits-and-inspections"
+ },
+ {
+  "ahj": "Ponce Inlet",
+  "county": "Volusia",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-236-2182",
+  "portal": "https://www.ponce-inlet.org/148/Building-Permitting",
+  "flags": "Town Building Department phone on official page; inspection hotline 386-236-2188",
+  "source": "https://www.ponce-inlet.org/148/Building-Permitting"
+ },
+ {
+  "ahj": "Port Orange",
+  "county": "Volusia",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-506-5602",
+  "portal": "https://www.port-orange.org/264/Community-Development-Building-Departmen",
+  "flags": "Building Permit/Inspection info line on official page; permits via SmartGov portal linked from the city's official Online Services page; Community Development main line 386-506-5600",
+  "source": "https://www.port-orange.org/264/Community-Development-Building-Departmen"
+ },
+ {
+  "ahj": "South Daytona",
+  "county": "Volusia",
+  "type": "city",
+  "via": "own office",
+  "phone": "386-322-3000",
+  "portal": "https://www.southdaytona.org/170/Building",
+  "flags": "Official Building page lists only city phone 386-322-3000 (no separate building dept phone shown); permit applications submitted by email; Permit Search Tool is Munis Self-Service portal linked from page",
+  "source": "https://www.southdaytona.org/170/Building"
+ }
+]
