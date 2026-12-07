@@ -143,7 +143,7 @@ export const JURISDICTIONS = [
     status: "live",
     adapter: "accela",
     portal: "https://aca-prod.accela.com/PASCO/Cap/CapHome.aspx?module=Building",
-    notes: "TAP WIRED 2026-11-15: Accela Citizen Access plain-HTTP tap (see Brevard note). Permit-mode spot-check vs the 2026-11-11 browser pull matched on every field incl. phone (RESNEW-2026-005684 → KB HOME TAMPA LLC, 8133879611).",
+    notes: "TAP WIRED 2026-11-15: Accela Citizen Access plain-HTTP tap (see Brevard note). Permit-mode spot-check vs the 2026-11-11 browser pull matched on every field incl. phone (RESNEW-2026-005684 → KB HOME TAMPA LLC).",
     cfg: { agency: "PASCO", module: "Building", county: "Pasco", windowDays: 120, maxDetails: 200, mergeMode: "union" },
   },
   {
@@ -169,7 +169,7 @@ export const JURISDICTIONS = [
     status: "live",
     adapter: "accela",
     portal: "https://aca-prod.accela.com/CITRUS/Cap/CapHome.aspx?module=Building",
-    notes: "TAP WIRED 2026-11-15: Accela Citizen Access plain-HTTP tap (see Brevard note). Permit-mode spot-check vs the 2026-11-11 browser pull matched on every field incl. phone (BLD2611-0517 → BY HIS GRACE DEVELOPMENT LLC, 3522075030).",
+    notes: "TAP WIRED 2026-11-15: Accela Citizen Access plain-HTTP tap (see Brevard note). Permit-mode spot-check vs the 2026-11-11 browser pull matched on every field incl. phone (BLD2611-0517 → BY HIS GRACE DEVELOPMENT LLC).",
     cfg: { agency: "CITRUS", module: "Building", county: "Citrus", permitType: "Building/Residential/NA/NA", descInclude: "new[\\s\\S]{0,40}(single|sfd|sfr|residen|dwelling|home|house|construction|duplex)|(single family|sfd|sfr)[\\s\\S]{0,30}new", descExclude: "alteration|addition|repair|reroof|re-roof|remodel|renovat|replacement|change ?out|demolition|accessory|shed|pool|fence|dock|seawall|screen|enclosure", windowDays: 60, maxDetails: 250, mergeMode: "union" },
   },
   {
