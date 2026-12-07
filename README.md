@@ -28,6 +28,7 @@ Daily cron (11:00 UTC / 6:00 AM America/New_York) runs all live adapters. If a s
 
 ## Rules
 
+- **Contacts stay sealed (2026-12-06):** builder contact details (contact name/title, email, phone) and per-permit record phones never ship in the public `docs/data.json`. They live in `docs/contacts.enc.json` (sharma-enc-v1, same app code as `services.enc.json`); the app merges them in memory only after the Service Companies unlock. `scripts/collect.mjs` and `scripts/merge-staged.mjs` seal on every write via `src/seal.js` and **fail closed** — they need `SHARMA_PASSCODE` (the app code) in the environment and write nothing without it. Proof: `SHARMA_PASSCODE=… node scripts/verify-contacts.mjs`.
 - No prices.
 - Footer uses the company name and license numbers only.
 - Do-not-contact companies are hidden. Large production builders are on a separate tab.

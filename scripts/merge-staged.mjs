@@ -10,16 +10,48 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { JURISDICTIONS } from "../src/counties.js";
 import { aggregate } from "../src/normalize.js";
+import {
+  finalizePayload,
+  resolvePassphrase,
+  unsealObject,
+} from "../src/seal.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const outPath = join(root, "docs", "data.json");
+const contactsPath = join(root, "docs", "contacts.enc.json");
 const files = process.argv.slice(2);
 if (!files.length) {
   console.error("No staged files given.");
   process.exit(1);
 }
 
+// Contacts sealing is fail-closed (same rule as the collector): no app code
+// in the environment, no write — a hand-merge must never put plaintext
+// contacts back into the public data.json.
+const passphrase = resolvePassphrase();
+if (!passphrase) {
+  console.error(
+    "SHARMA_PASSCODE is not set — refusing to merge: Lead Finder contacts must stay sealed in docs/contacts.enc.json."
+  );
+  process.exit(1);
+}
+
 const payload = JSON.parse(await readFile(outPath, "utf8"));
+// Existing records carry no phones in the public file; re-attach them from
+// the sealed envelope (index-aligned, count-checked) so the rebuild below
+// keeps every builder's record-derived phone.
+try {
+  const prevEnv = JSON.parse(await readFile(contactsPath, "utf8"));
+  const prevContacts = unsealObject(prevEnv, passphrase);
+  if (prevContacts.recordCount === (payload.records || []).length) {
+    (payload.records || []).forEach((r, i) => {
+      const p = (prevContacts.recordPhones || {})[i];
+      if (p && !r.phone) r.phone = p;
+    });
+  }
+} catch {
+  // No readable envelope yet — existing records keep no phone.
+}
 const records = [...(payload.records || [])];
 const seen = new Set(records.map((r) => `${r.county}|${r.permitNo}`));
 const addedByCounty = {};
@@ -93,6 +125,11 @@ const out = {
   },
 };
 
-await writeFile(outPath, JSON.stringify(out));
+const fin = finalizePayload(out, passphrase);
+await writeFile(outPath, fin.dataJson);
+await writeFile(contactsPath, fin.envelopeJson);
 console.log(`Merged +${added} → total ${records.length} records, ${agg.builders.length} builders`);
+console.log(
+  `Sealed contacts: ${Object.keys(fin.contacts.builders).length} builders, ${Object.keys(fin.contacts.recordPhones).length} permit-record phones -> ${contactsPath}`
+);
 console.log(`By county added: ${JSON.stringify(addedByCounty)}`);

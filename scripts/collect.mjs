@@ -11,15 +11,50 @@ import { fileURLToPath } from "node:url";
 import { runLiveAdapters } from "../src/adapters/index.js";
 import { JURISDICTIONS } from "../src/counties.js";
 import { aggregate } from "../src/normalize.js";
+import {
+  finalizePayload,
+  resolvePassphrase,
+  unsealObject,
+} from "../src/seal.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const outPath = join(root, "docs", "data.json");
+const contactsPath = join(root, "docs", "contacts.enc.json");
+
+// Contacts sealing is fail-closed: without the app code in the environment
+// this run writes NOTHING, so a regeneration can never re-emit plaintext
+// contacts into the public data.json. (Same code that unlocks
+// docs/services.enc.json in the app; environment only, never hard-coded.)
+const passphrase = resolvePassphrase();
+if (!passphrase) {
+  throw new Error(
+    "SHARMA_PASSCODE is not set — refusing to collect: Lead Finder contacts must stay sealed in docs/contacts.enc.json."
+  );
+}
 
 let prev = null;
 try {
   prev = JSON.parse(await readFile(outPath, "utf8"));
 } catch {
   prev = null;
+}
+
+// The public data.json no longer carries record phones, so carried-forward
+// records would lose theirs. Re-attach them from the previous sealed
+// envelope (index-aligned, count-checked) before the merge below.
+if (prev && (prev.records || []).length) {
+  try {
+    const prevEnv = JSON.parse(await readFile(contactsPath, "utf8"));
+    const prevContacts = unsealObject(prevEnv, passphrase);
+    if (prevContacts.recordCount === prev.records.length) {
+      prev.records.forEach((r, i) => {
+        const p = (prevContacts.recordPhones || {})[i];
+        if (p && !r.phone) r.phone = p;
+      });
+    }
+  } catch {
+    // No readable previous envelope — carried records keep no phone.
+  }
 }
 
 const result = await runLiveAdapters(null);
@@ -112,9 +147,14 @@ const payload = {
   },
 };
 
+const fin = finalizePayload(payload, passphrase);
 await mkdir(dirname(outPath), { recursive: true });
-await writeFile(outPath, JSON.stringify(payload));
+await writeFile(outPath, fin.dataJson);
+await writeFile(contactsPath, fin.envelopeJson);
 console.log(`Wrote ${outPath}`);
+console.log(
+  `Sealed contacts: ${Object.keys(fin.contacts.builders).length} builders, ${Object.keys(fin.contacts.recordPhones).length} permit-record phones -> ${contactsPath}`
+);
 console.log(`Live sources: ${payload.liveSources.join(", ") || "none"}`);
 console.log(`Permits: ${payload.stats.permits} · Custom: ${payload.stats.custom} · Production: ${payload.stats.production} · Skipped DNC: ${payload.stats.skippedDnc}`);
 for (const c of counties.filter((x) => x.status === "live" || x.error)) {

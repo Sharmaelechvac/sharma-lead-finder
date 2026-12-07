@@ -256,12 +256,25 @@ const STATUSES = ["New", "Called", "Interested", "Not interested", "Won"];
 
 export { STATUSES };
 
+// Some county feeds embed a personal email in the applicant string
+// ("LICENSED PROFESSIONAL: JANE DOE JANE@EXAMPLE.COM"). Strip the email so
+// it never reaches the public data file; the name itself stays.
+export function stripNameEmail(s) {
+  if (!s) return "";
+  return String(s)
+    .replace(/\S+@\S+\.\S+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 export function cleanName(raw) {
   if (!raw) return "";
-  return String(raw)
-    .replace(/\s+/g, " ")
-    .replace(/,?\s*d\/b\/a\s+/i, " ")
-    .trim();
+  return stripNameEmail(
+    String(raw)
+      .replace(/\s+/g, " ")
+      .replace(/,?\s*d\/b\/a\s+/i, " ")
+      .trim()
+  );
 }
 
 export function normName(raw) {

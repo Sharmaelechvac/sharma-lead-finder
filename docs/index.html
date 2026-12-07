@@ -553,6 +553,7 @@ async function load(){
     // records with no builder, and do-not-contact builders' records, stay hidden.
     const visIds = new Set((DATA.builders||[]).map(b => b.id));
     VISIBLE_RECS = (DATA.records||[]).filter(r => visIds.has(slugId(r.builder)));
+    applyContacts();
     buildCountyChips();
     buildStatusOptions();
     renderStats();
@@ -634,8 +635,8 @@ function builderPasses(b, ignoreCounty){
   if(typeF === "production" && !b.production) return false;
   if(!ignoreCounty && countySel && !(b.counties||[]).includes(countySel)) return false;
   if(statusF && b.status !== statusF) return false;
-  if(hasF.phone && !b.phone) return false;
-  if(hasF.email && !b.email) return false;
+  if(hasF.phone && !(b.phone || b.hasPhone)) return false;
+  if(hasF.email && !(b.email || b.hasEmail)) return false;
   if(hasF.website && !b.website) return false;
   const toks = tokens();
   if(toks.length){
@@ -686,6 +687,8 @@ function card(b){
   if(b.website) acts.push(`<a class="act map" href="${esc(b.website)}" target="_blank" rel="noopener">${iconWeb()} Website</a>`);
   if(b.addresses && b.addresses[0]) acts.push(`<a class="act map" href="${esc(mapHref(b.addresses[0]))}" target="_blank" rel="noopener">${iconMap()} Map</a>`);
   const contact = b.contactName ? `<p class="contact-line">Contact: <b>${hl(b.contactName)}</b>${b.contactTitle?` <span>— ${esc(b.contactTitle)}</span>`:""}</p>` : "";
+  const lockedHint = (!CONTACTS && (b.hasPhone || b.hasEmail || b.hasContact))
+    ? `<p class="contact-line">Contact details locked — unlock with the app code in Service Companies.</p>` : "";
   const chips = STATUSES.map(s=>{
     const cls = s==="Not interested" ? "chip" : "chip "+s.replace(/\s+/g,"");
     return `<button type="button" class="${cls}${s===b.status?" on":""}" data-st="${esc(s)}">${esc(s)}</button>`;
@@ -701,7 +704,7 @@ function card(b){
     <div class="badges">${badges}</div>
     <div class="stat"><span><b>${b.permitCount}</b> recent permit${b.permitCount===1?"":"s"}</span>
       <span>Latest ${fmtDate(b.latestDate)}</span></div>
-    ${contact}
+    ${contact}${lockedHint}
     ${acts.length?`<div class="actions">${acts.join("")}</div>`:""}
     ${permBlock}
     <div class="chips">${chips}</div>
@@ -868,22 +871,60 @@ async function svcFetchEnv(){
   SVC_ENV = await r.json();
   return SVC_ENV;
 }
-async function svcTryUnlock(code){
-  const env = await svcFetchEnv();
+async function decryptEnv(env, code){
   const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(code), "PBKDF2", false, ["deriveKey"]);
   const key = await crypto.subtle.deriveKey(
     { name: "PBKDF2", salt: b64bytes(env.salt), iterations: env.iterations || 600000, hash: "SHA-256" },
     base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
   const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64bytes(env.iv) }, key, b64bytes(env.ciphertext));
-  SVC = JSON.parse(new TextDecoder().decode(pt));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+async function svcTryUnlock(code){
+  const env = await svcFetchEnv();
+  SVC = await decryptEnv(env, code);
   try {
     const saved = JSON.parse(localStorage.getItem("service-status") || "{}");
     (SVC.companies || []).forEach(c => {
       if(saved[c.id]){ c.status = saved[c.id].status || c.status; c.notes = saved[c.id].notes ?? c.notes; }
     });
   } catch(e){}
+  await contactsTryLoad(code);
   buildSegChips();
   return true;
+}
+/* Builder contacts (encrypted docs/contacts.enc.json — same app code as the
+   service list). The public data.json carries no contact fields at all; once
+   the services unlock succeeds, contacts are decrypted and merged into the
+   in-memory records only. Without the unlock, cards simply show no contact
+   fields — the values are not on the page to scrape. */
+let CONTACTS = null, CONTACTS_ENV = null;
+async function contactsTryLoad(code){
+  try {
+    if(!CONTACTS_ENV){
+      const r = await fetch("contacts.enc.json", { cache: "no-store" });
+      if(!r.ok) return;
+      CONTACTS_ENV = await r.json();
+    }
+    CONTACTS = await decryptEnv(CONTACTS_ENV, code);
+    applyContacts();
+  } catch(e){ /* contacts stay locked; the services unlock is unaffected */ }
+}
+function applyContacts(){
+  if(!CONTACTS || !DATA) return;
+  const byId = CONTACTS.builders || {};
+  (DATA.builders || []).forEach(b => {
+    const c = byId[b.id];
+    if(!c) return;
+    ["contactName", "contactTitle", "email", "phone"].forEach(f => { if(c[f]) b[f] = c[f]; });
+  });
+  const recs = DATA.records || [];
+  if(CONTACTS.recordCount === recs.length){
+    const rp = CONTACTS.recordPhones || {};
+    for(const k in rp){ const r = recs[+k]; if(r) r.phone = rp[k]; }
+  }
+  BHAY.clear();
+  MATCHED.clear();
+  recs.forEach(r => { r._h = null; });
 }
 function doSvcUnlock(){
   const inp = $("#svc-code");
